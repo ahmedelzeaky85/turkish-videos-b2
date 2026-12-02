@@ -1,0 +1,168 @@
+{
+ "level": "b2",
+ "day": 6,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "tr-b2-day06-s01",
+   "fr": "Toplantıya katılabildin mi dün?",
+   "ar": "قدرت تحضر الاجتماع إمبارح؟",
+   "bytes": 16128
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "tr-b2-day06-s02",
+   "fr": "Hayır, toplantı ileri bir tarihe ertelendi zaten.",
+   "ar": "لأ، الاجتماع أصلاً اتأجل لتاريخ تاني",
+   "bytes": 27264
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "tr-b2-day06-s03",
+   "fr": "İyi olmuş. Zamanında gelseydik bile boşuna beklerdik.",
+   "ar": "كويس. حتى لو كنا جينا في الميعاد، كنا هنستنى على الفاضي",
+   "bytes": 30528
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "tr-b2-day06-s04",
+   "fr": "Müdür ne dedi, duydun mu?",
+   "ar": "المدير قال إيه، سمعت؟",
+   "bytes": 14592
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "tr-b2-day06-s05",
+   "fr": "Müdür, projenin bütçesinin onaylandığını söyledi.",
+   "ar": "المدير قال إن ميزانية المشروع اتوافق عليها",
+   "bytes": 27648
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "tr-b2-day06-s06",
+   "fr": "Harika! Senin sayende bu noktaya geldik.",
+   "ar": "جميل! بفضلك وصلنا للمرحلة دي",
+   "bytes": 25344
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "tr-b2-day06-s07",
+   "fr": "Olur mu öyle şey, hepimiz çalıştık.",
+   "ar": "كلام إيه ده، كلنا اشتغلنا",
+   "bytes": 19008
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "tr-b2-day06-s08",
+   "fr": "Zengin olsaydım bu şirketi satın alırdım.",
+   "ar": "لو كنت غني، كنت اشتريت الشركة دي",
+   "bytes": 21504
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "tr-b2-day06-s09",
+   "fr": "Senin yerinde olsaydım önce zam isterdim.",
+   "ar": "لو كنت مكانك، كنت طلبت زيادة الأول",
+   "bytes": 23424
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "tr-b2-day06-s10",
+   "fr": "Haklısın. Zorluklara rağmen pes etmedik.",
+   "ar": "معاك حق. رغم الصعوبات ما استسلمناش",
+   "bytes": 25152
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "tr-b2-day06-s11",
+   "fr": "Sözleşme iki tarafça imzalanacak mı?",
+   "ar": "العقد هيتوقع من الطرفين؟",
+   "bytes": 22464
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "tr-b2-day06-s12",
+   "fr": "Evet, sonuçlar kamuoyuyla paylaşılacakmış.",
+   "ar": "أيوه، وبيقولوا إن النتايج هتتنشر للناس",
+   "bytes": 23232
+  },
+  {
+   "line": 13,
+   "file": "day06-line013.mp3",
+   "sentence_id": "tr-b2-day06-s13",
+   "fr": "Keşke daha önce başvursaydım bu projeye.",
+   "ar": "يا ريتني كنت قدمت على المشروع ده بدري",
+   "bytes": 20928
+  },
+  {
+   "line": 14,
+   "file": "day06-line014.mp3",
+   "sentence_id": "tr-b2-day06-s14",
+   "fr": "Geç değil. Azmin sayesinde halledersin.",
+   "ar": "لسه مش متأخر. بإصرارك هتقدر",
+   "bytes": 21888
+  },
+  {
+   "line": 15,
+   "file": "day06-line015.mp3",
+   "sentence_id": "tr-b2-day06-s15",
+   "fr": "İnşallah. Kötü hava yüzünden uçuşum da iptal oldu bu arada.",
+   "ar": "إن شاء الله. بالمناسبة رحلتي برضو اتلغت بسبب الجو الوحش",
+   "bytes": 33024
+  },
+  {
+   "line": 16,
+   "file": "day06-line016.mp3",
+   "sentence_id": "tr-b2-day06-s16",
+   "fr": "Geçmiş olsun. Her şeye rağmen gülümsemeyi bırakmıyorsun.",
+   "ar": "سلامتك. رغم كل حاجة، ما بتبطلكش تبتسم",
+   "bytes": 29568
+  },
+  {
+   "line": 17,
+   "file": "day06-line017.mp3",
+   "sentence_id": "tr-b2-day06-s17",
+   "fr": "Ne yapayım, hayat devam ediyor.",
+   "ar": "أعمل إيه، الحياة ماشية",
+   "bytes": 18048
+  },
+  {
+   "line": 18,
+   "file": "day06-line018.mp3",
+   "sentence_id": "tr-b2-day06-s18",
+   "fr": "Bence bu yıl bizim yılımız olacak.",
+   "ar": "أنا شايف إن السنة دي هتبقى سنتنا",
+   "bytes": 18624
+  },
+  {
+   "line": 19,
+   "file": "day06-line019.mp3",
+   "sentence_id": "tr-b2-day06-s19",
+   "fr": "İnşallah. Yarın toplantıda görüşürüz.",
+   "ar": "إن شاء الله. نتقابل في اجتماع بكرة",
+   "bytes": 23424
+  },
+  {
+   "line": 20,
+   "file": "day06-line020.mp3",
+   "sentence_id": "tr-b2-day06-s20",
+   "fr": "Görüşürüz, kendine iyi bak.",
+   "ar": "نتقابل، خد بالك من نفسك",
+   "bytes": 14784
+  }
+ ]
+}

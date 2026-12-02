@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 5,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "tr-b2-day05-s01",
+   "fr": "Şirketimiz bu yıl ihracatını artırdı.",
+   "ar": "شركتنا السنة دي زودت صادراتها",
+   "bytes": 24384
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "tr-b2-day05-s02",
+   "fr": "Yeni müdür görevine bugün başladı.",
+   "ar": "المدير الجديد بدأ شغله النهارده",
+   "bytes": 19392
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "tr-b2-day05-s03",
+   "fr": "Toplantıda önemli kararlar alındı.",
+   "ar": "في الاجتماع اتاخدت قرارات مهمة",
+   "bytes": 19392
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "tr-b2-day05-s04",
+   "fr": "Personel sayısını azaltmak zorunda kaldık.",
+   "ar": "اتضطرينا نقلل عدد الموظفين",
+   "bytes": 23232
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "tr-b2-day05-s05",
+   "fr": "Sözleşme iki tarafça imzalandı.",
+   "ar": "العقد اتوقع من الطرفين",
+   "bytes": 19584
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "tr-b2-day05-s06",
+   "fr": "Bu ayki satış hedeflerimizi aştık.",
+   "ar": "عدينا أهداف المبيعات بتاعة الشهر ده",
+   "bytes": 18432
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "tr-b2-day05-s07",
+   "fr": "Müşteri memnuniyeti bizim için öncelikli.",
+   "ar": "رضا العميل أولوية عندنا",
+   "bytes": 20544
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "tr-b2-day05-s08",
+   "fr": "Proje bütçesi onaylandı.",
+   "ar": "ميزانية المشروع اتوافق عليها",
+   "bytes": 16128
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "tr-b2-day05-s09",
+   "fr": "Rakip firmalarla aramızdaki farkı kapatmalıyız.",
+   "ar": "لازم نقرب الفرق بيننا وبين الشركات المنافسة",
+   "bytes": 23808
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "tr-b2-day05-s10",
+   "fr": "Yıllık rapor yönetim kuruluna sunuldu.",
+   "ar": "التقرير السنوي اتقدم لمجلس الإدارة",
+   "bytes": 21312
+  },
+  {
+   "line": 11,
+   "file": "day05-line011.mp3",
+   "sentence_id": "tr-b2-day05-s11",
+   "fr": "İş başvuruları internetten alınıyor.",
+   "ar": "طلبات الشغل بتتقدم من النت",
+   "bytes": 20544
+  },
+  {
+   "line": 12,
+   "file": "day05-line012.mp3",
+   "sentence_id": "tr-b2-day05-s12",
+   "fr": "Departmanlar arası işbirliği şart.",
+   "ar": "التعاون بين الأقسام ضروري",
+   "bytes": 19008
+  },
+  {
+   "line": 13,
+   "file": "day05-line013.mp3",
+   "sentence_id": "tr-b2-day05-s13",
+   "fr": "Şirket politikası gereği mesai saatleri değişti.",
+   "ar": "حسب سياسة الشركة، مواعيد الشغل اتغيرت",
+   "bytes": 24768
+  },
+  {
+   "line": 14,
+   "file": "day05-line014.mp3",
+   "sentence_id": "tr-b2-day05-s14",
+   "fr": "Performans değerlendirmesi yılda bir yapılır.",
+   "ar": "تقييم الأداء بيتعمل مرة في السنة",
+   "bytes": 23424
+  },
+  {
+   "line": 15,
+   "file": "day05-line015.mp3",
+   "sentence_id": "tr-b2-day05-s15",
+   "fr": "Kriz yönetimi konusunda eğitim aldık.",
+   "ar": "خدنا تدريب في إدارة الأزمات",
+   "bytes": 19968
+  }
+ ]
+}
