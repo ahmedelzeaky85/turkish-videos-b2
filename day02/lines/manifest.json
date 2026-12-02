@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 2,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "tr-b2-day02-s01",
+   "fr": "Zamanında gelseydik uçağı kaçırmazdık.",
+   "ar": "لو كنا جينا بدري كنا لحقنا الطيارة",
+   "bytes": 20544
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "tr-b2-day02-s02",
+   "fr": "Bunu bilseydim sana söylerdim.",
+   "ar": "لو كنت أعرف كده كنت قلتلك",
+   "bytes": 17664
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "tr-b2-day02-s03",
+   "fr": "Keşke daha fazla çalışsaydım.",
+   "ar": "يا ريتني كنت ذاكرت أكتر",
+   "bytes": 18624
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "tr-b2-day02-s04",
+   "fr": "Senin yerinde olsaydım teklifi kabul ederdim.",
+   "ar": "لو كنت مكانك كنت قبلت العرض",
+   "bytes": 22848
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "tr-b2-day02-s05",
+   "fr": "Zengin olsaydım dünyayı gezerdim.",
+   "ar": "لو كنت غني كنت سافرت حوالين العالم",
+   "bytes": 19008
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "tr-b2-day02-s06",
+   "fr": "O gün erken çıkmasaydık kazaya yakalanırdık.",
+   "ar": "لو ما كنا طلعنا بدري اليوم ده، كنا دخلنا في الحادثة",
+   "bytes": 24768
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "tr-b2-day02-s07",
+   "fr": "Yağmur yağmasaydı pikniğe giderdik.",
+   "ar": "لو ما كانتش مطرت، كنا رحنا النزهة",
+   "bytes": 19392
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "tr-b2-day02-s08",
+   "fr": "Bir gün her şeyin değişeceğini düşünür müydün?",
+   "ar": "كنت تفتكر إن كل حاجة ممكن تتغير؟",
+   "bytes": 20544
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "tr-b2-day02-s09",
+   "fr": "Daha çok param olsaydı bu evi alırdım.",
+   "ar": "لو معايا فلوس أكتر، كنت اشتريت البيت ده",
+   "bytes": 17664
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "tr-b2-day02-s10",
+   "fr": "Otobüs gecikmeseydi toplantıya yetişirdim.",
+   "ar": "لو الأتوبيس ما اتأخرش، كنت لحقت الاجتماع",
+   "bytes": 21312
+  },
+  {
+   "line": 11,
+   "file": "day02-line011.mp3",
+   "sentence_id": "tr-b2-day02-s11",
+   "fr": "Keşke gençliğimde daha çok okusaydım.",
+   "ar": "يا ريتني كنت قريت أكتر وأنا صغير",
+   "bytes": 20352
+  },
+  {
+   "line": 12,
+   "file": "day02-line012.mp3",
+   "sentence_id": "tr-b2-day02-s12",
+   "fr": "Onu son kez görseydim her şeyi anlatırdım.",
+   "ar": "لو شفته آخر مرة، كنت حكيتله كل حاجة",
+   "bytes": 25344
+  },
+  {
+   "line": 13,
+   "file": "day02-line013.mp3",
+   "sentence_id": "tr-b2-day02-s13",
+   "fr": "Hava güzel olsaydı denize girerdik.",
+   "ar": "لو الجو كان حلو، كنا نزلنا البحر",
+   "bytes": 20352
+  },
+  {
+   "line": 14,
+   "file": "day02-line014.mp3",
+   "sentence_id": "tr-b2-day02-s14",
+   "fr": "Seni dinleseydim bu hatayı yapmazdım.",
+   "ar": "لو سمعت كلامك، ما كنتش عملت الغلطة دي",
+   "bytes": 20352
+  },
+  {
+   "line": 15,
+   "file": "day02-line015.mp3",
+   "sentence_id": "tr-b2-day02-s15",
+   "fr": "Elimde imkân olsaydı hepinize yardım ederdim.",
+   "ar": "لو عندي إمكانية، كنت ساعدتكم كلكم",
+   "bytes": 23808
+  }
+ ]
+}
