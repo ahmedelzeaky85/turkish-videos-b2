@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 14,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "tr-b2-day14-s01",
+   "fr": "Seçimlerde oy kullanmak vatandaşlık görevidir.",
+   "ar": "التصويت في الانتخابات واجب كل مواطن",
+   "bytes": 27072
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "tr-b2-day14-s02",
+   "fr": "Adaylar televizyonda açık oturuma katıldı.",
+   "ar": "المرشحين شاركوا في مناظرة على التلفزيون",
+   "bytes": 23808
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "tr-b2-day14-s03",
+   "fr": "Seçim sonuçları gece yarısı açıklandı.",
+   "ar": "نتايج الانتخابات اتعلنت نص الليل",
+   "bytes": 19968
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "tr-b2-day14-s04",
+   "fr": "Gençlerin siyasete ilgisi artıyor.",
+   "ar": "اهتمام الشباب بالسياسة بيزيد",
+   "bytes": 18432
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "tr-b2-day14-s05",
+   "fr": "Partiler seçim vaatlerini açıkladı.",
+   "ar": "الأحزاب أعلنت وعودها الانتخابية",
+   "bytes": 19392
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "tr-b2-day14-s06",
+   "fr": "Katılım oranı beklenenden yüksek çıktı.",
+   "ar": "نسبة المشاركة طلعت أعلى من المتوقع",
+   "bytes": 21312
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "tr-b2-day14-s07",
+   "fr": "Yerel yönetimler şehir hayatını doğrudan etkiliyor.",
+   "ar": "الإدارة المحلية بتأثر على حياة المدينة مباشرة",
+   "bytes": 26304
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "tr-b2-day14-s08",
+   "fr": "Muhalefet hükûmetin politikalarını eleştirdi.",
+   "ar": "المعارضة انتقدت سياسات الحكومة",
+   "bytes": 24768
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "tr-b2-day14-s09",
+   "fr": "Seçim kampanyası iki ay sürdü.",
+   "ar": "الحملة الانتخابية استمرت شهرين",
+   "bytes": 18432
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "tr-b2-day14-s10",
+   "fr": "Vatandaşlar ekonomik sorunlara çözüm bekliyor.",
+   "ar": "المواطنين مستنيين حل للمشاكل الاقتصادية",
+   "bytes": 23808
+  },
+  {
+   "line": 11,
+   "file": "day14-line011.mp3",
+   "sentence_id": "tr-b2-day14-s11",
+   "fr": "Mecliste yeni bir yasa tasarısı görüşülüyor.",
+   "ar": "في مشروع قانون جديد بيتناقش في البرلمان",
+   "bytes": 20544
+  },
+  {
+   "line": 12,
+   "file": "day14-line012.mp3",
+   "sentence_id": "tr-b2-day14-s12",
+   "fr": "Seçim güvenliği büyük önem taşıyor.",
+   "ar": "أمن الانتخابات مهم أوي",
+   "bytes": 18432
+  },
+  {
+   "line": 13,
+   "file": "day14-line013.mp3",
+   "sentence_id": "tr-b2-day14-s13",
+   "fr": "Kamuoyu araştırmaları her hafta yayımlanıyor.",
+   "ar": "استطلاعات الرأي بتتنشر كل أسبوع",
+   "bytes": 24192
+  },
+  {
+   "line": 14,
+   "file": "day14-line014.mp3",
+   "sentence_id": "tr-b2-day14-s14",
+   "fr": "Siyasi partiler koalisyon görüşmeleri yapıyor.",
+   "ar": "الأحزاب السياسية بتتفاوض على ائتلاف",
+   "bytes": 23808
+  },
+  {
+   "line": 15,
+   "file": "day14-line015.mp3",
+   "sentence_id": "tr-b2-day14-s15",
+   "fr": "Demokrasi katılımla güçlenir.",
+   "ar": "الديمقراطية بتقوى بالمشاركة",
+   "bytes": 19968
+  }
+ ]
+}

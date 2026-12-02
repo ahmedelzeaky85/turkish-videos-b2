@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 13,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "tr-b2-day13-s01",
+   "fr": "İklim değişikliği bütün dünyayı etkiliyor.",
+   "ar": "تغير المناخ بيأثر على العالم كله",
+   "bytes": 21312
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "tr-b2-day13-s02",
+   "fr": "Denizlerdeki plastik kirliliği artıyor.",
+   "ar": "تلوث البلاستيك في البحار بيزيد",
+   "bytes": 21888
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "tr-b2-day13-s03",
+   "fr": "Yenilenebilir enerji kaynaklarına yatırım şart.",
+   "ar": "الاستثمار في الطاقة المتجددة ضروري",
+   "bytes": 24192
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "tr-b2-day13-s04",
+   "fr": "Orman yangınları her yaz tekrar ediyor.",
+   "ar": "حرايق الغابات بتتكرر كل صيف",
+   "bytes": 20544
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "tr-b2-day13-s05",
+   "fr": "Geri dönüşüm alışkanlık hâline gelmeli.",
+   "ar": "إعادة التدوير لازم تبقى عادة",
+   "bytes": 20928
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "tr-b2-day13-s06",
+   "fr": "Kuraklık tarımı olumsuz etkiliyor.",
+   "ar": "الجفاف بيأثر سلبي على الزراعة",
+   "bytes": 18624
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "tr-b2-day13-s07",
+   "fr": "Elektrikli arabalar giderek yaygınlaşıyor.",
+   "ar": "العربيات الكهربا بقت منتشرة أكتر",
+   "bytes": 22272
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "tr-b2-day13-s08",
+   "fr": "Hava kirliliği büyük şehirlerin en önemli sorunu.",
+   "ar": "تلوث الهوا أهم مشكلة في المدن الكبيرة",
+   "bytes": 24192
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "tr-b2-day13-s09",
+   "fr": "Su tasarrufu için herkes üzerine düşeni yapmalı.",
+   "ar": "كل واحد لازم يعمل اللي عليه علشان نوفر المية",
+   "bytes": 26688
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "tr-b2-day13-s10",
+   "fr": "Nesli tükenen türlerin korunması gerekiyor.",
+   "ar": "لازم حماية الكائنات المهددة بالانقراض",
+   "bytes": 23808
+  },
+  {
+   "line": 11,
+   "file": "day13-line011.mp3",
+   "sentence_id": "tr-b2-day13-s11",
+   "fr": "Devlet çevre yasalarını sıkılaştırdı.",
+   "ar": "الدولة شددت قوانين البيئة",
+   "bytes": 20352
+  },
+  {
+   "line": 12,
+   "file": "day13-line012.mp3",
+   "sentence_id": "tr-b2-day13-s12",
+   "fr": "Plastik poşet kullanımı azaldı.",
+   "ar": "استخدام الأكياس البلاستيك قل",
+   "bytes": 17664
+  },
+  {
+   "line": 13,
+   "file": "day13-line013.mp3",
+   "sentence_id": "tr-b2-day13-s13",
+   "fr": "Doğal afetlere karşı hazırlıklı olmalıyız.",
+   "ar": "لازم نكون مستعدين للكوارث الطبيعية",
+   "bytes": 21504
+  },
+  {
+   "line": 14,
+   "file": "day13-line014.mp3",
+   "sentence_id": "tr-b2-day13-s14",
+   "fr": "Temiz enerji geleceğin çözümü.",
+   "ar": "الطاقة النضيفة حل المستقبل",
+   "bytes": 17664
+  },
+  {
+   "line": 15,
+   "file": "day13-line015.mp3",
+   "sentence_id": "tr-b2-day13-s15",
+   "fr": "Çevre bilinci küçük yaşta kazandırılmalı.",
+   "ar": "الوعي البيئي لازم يتغرس من صغر السن",
+   "bytes": 22464
+  }
+ ]
+}
