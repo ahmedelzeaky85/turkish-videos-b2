@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 29,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "tr-b2-day29-s01",
+   "fr": "Hedefsiz insan rüzgârsız gemi gibidir.",
+   "ar": "الإنسان من غير هدف زي مركب من غير شراع",
+   "bytes": 19968
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "tr-b2-day29-s02",
+   "fr": "Kısa vadeli hedefler uzun vadeli hayallere giden yoldur.",
+   "ar": "الأهداف القريبة طريق للأحلام البعيدة",
+   "bytes": 32064
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "tr-b2-day29-s03",
+   "fr": "Her yıl başında kendime yeni hedefler koyarım.",
+   "ar": "كل أول سنة بحط لنفسي أهداف جديدة",
+   "bytes": 22464
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "tr-b2-day29-s04",
+   "fr": "Başarı bir gecede gelmez.",
+   "ar": "النجاح مش بييجي في ليلة",
+   "bytes": 16128
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "tr-b2-day29-s05",
+   "fr": "Pes etmek hiçbir zaman çözüm değil.",
+   "ar": "الاستسلام مش حل أبداً",
+   "bytes": 18048
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "tr-b2-day29-s06",
+   "fr": "Küçük adımlar büyük değişimler getirir.",
+   "ar": "الخطوات الصغيرة بتجيب تغييرات كبيرة",
+   "bytes": 21312
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "tr-b2-day29-s07",
+   "fr": "Kendime beş yıllık bir plan yaptım.",
+   "ar": "عملت لنفسي خطة خمس سنين",
+   "bytes": 18624
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "tr-b2-day29-s08",
+   "fr": "Hayal kurmaktan korkma.",
+   "ar": "ما تخافش تحلم",
+   "bytes": 14592
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "tr-b2-day29-s09",
+   "fr": "Başarısızlık öğretmenin en iyisidir.",
+   "ar": "الفشل أحسن مدرس",
+   "bytes": 20928
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "tr-b2-day29-s10",
+   "fr": "Bugün yaptığın şey yarınını belirler.",
+   "ar": "اللي بتعمله النهارده بيحدد بكره بتاعك",
+   "bytes": 19584
+  },
+  {
+   "line": 11,
+   "file": "day29-line011.mp3",
+   "sentence_id": "tr-b2-day29-s11",
+   "fr": "Disiplin motivasyondan daha güçlüdür.",
+   "ar": "الانضباط أقوى من الحافز",
+   "bytes": 20352
+  },
+  {
+   "line": 12,
+   "file": "day29-line012.mp3",
+   "sentence_id": "tr-b2-day29-s12",
+   "fr": "Zamanını iyi yöneten hayatını yönetir.",
+   "ar": "اللي بيدير وقته كويس بيدير حياته",
+   "bytes": 21312
+  },
+  {
+   "line": 13,
+   "file": "day29-line013.mp3",
+   "sentence_id": "tr-b2-day29-s13",
+   "fr": "Konfor alanından çıkmak gerekir.",
+   "ar": "لازم تخرج من منطقة الراحة",
+   "bytes": 17664
+  },
+  {
+   "line": 14,
+   "file": "day29-line014.mp3",
+   "sentence_id": "tr-b2-day29-s14",
+   "fr": "Gelecek bugün atılan adımlarla şekillenir.",
+   "ar": "المستقبل بيتشكل بالخطوات اللي بتتاخد النهارده",
+   "bytes": 22848
+  },
+  {
+   "line": 15,
+   "file": "day29-line015.mp3",
+   "sentence_id": "tr-b2-day29-s15",
+   "fr": "Kendine inanmak her şeyin başlangıcı.",
+   "ar": "الثقة بالنفس بداية كل حاجة",
+   "bytes": 21504
+  }
+ ]
+}
