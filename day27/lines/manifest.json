@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 27,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "tr-b2-day27-s01",
+   "fr": "Milli takım turnuvada çeyrek finale yükseldi.",
+   "ar": "المنتخب الوطني طلع لربع النهائي في البطولة",
+   "bytes": 23424
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "tr-b2-day27-s02",
+   "fr": "Derbi maçında tribünler tıklım tıklım doluydu.",
+   "ar": "مدرجات ماتش الديربي كانت مليانة عن الآخر",
+   "bytes": 23808
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "tr-b2-day27-s03",
+   "fr": "Sporcu olimpiyatlarda rekor kırdı.",
+   "ar": "اللاعب كسر الرقم القياسي في الأولمبياد",
+   "bytes": 21312
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "tr-b2-day27-s04",
+   "fr": "Fair play ruhu skordan daha önemli.",
+   "ar": "روح اللعب النضيف أهم من النتيجة",
+   "bytes": 20928
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "tr-b2-day27-s05",
+   "fr": "Antrenman disiplinli olmadan başarı gelmez.",
+   "ar": "من غير تدريب منتظم مفيش نجاح",
+   "bytes": 25728
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "tr-b2-day27-s06",
+   "fr": "Hakem tartışmalı bir karar verdi.",
+   "ar": "الحكم خد قرار مثير للجدل",
+   "bytes": 18624
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "tr-b2-day27-s07",
+   "fr": "Transfer döneminde büyük paralar konuşuluyor.",
+   "ar": "في فترة الانتقالات بيتكلم في فلوس كبيرة",
+   "bytes": 20544
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "tr-b2-day27-s08",
+   "fr": "Taraftarlar takımlarına tutkuyla bağlı.",
+   "ar": "الجمهور مرتبط بفرقته بعشق",
+   "bytes": 23808
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "tr-b2-day27-s09",
+   "fr": "Sakatlığı yüzünden sezonu kapattı.",
+   "ar": "قفل الموسم بسبب الإصابة",
+   "bytes": 18432
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "tr-b2-day27-s10",
+   "fr": "Genç sporcular geleceğin yıldızları.",
+   "ar": "اللاعبين الصغيرين نجوم المستقبل",
+   "bytes": 19968
+  },
+  {
+   "line": 11,
+   "file": "day27-line011.mp3",
+   "sentence_id": "tr-b2-day27-s11",
+   "fr": "Uzatma dakikalarında gelen gol herkesi ayağa kaldırdı.",
+   "ar": "الجون اللي جاب في الدقايق الإضافية وقف الكل",
+   "bytes": 28608
+  },
+  {
+   "line": 12,
+   "file": "day27-line012.mp3",
+   "sentence_id": "tr-b2-day27-s12",
+   "fr": "Basketbolda deplasman galibiyeti önemlidir.",
+   "ar": "الفوز بره الملعب مهم في البسكت",
+   "bytes": 23232
+  },
+  {
+   "line": 13,
+   "file": "day27-line013.mp3",
+   "sentence_id": "tr-b2-day27-s13",
+   "fr": "Kulüp mali krizle boğuşuyor.",
+   "ar": "النادي بيصارع أزمة مالية",
+   "bytes": 17664
+  },
+  {
+   "line": 14,
+   "file": "day27-line014.mp3",
+   "sentence_id": "tr-b2-day27-s14",
+   "fr": "Olimpiyat ruhu barış ve dostluk demektir.",
+   "ar": "الروح الأولمبية معناها سلام وصداقة",
+   "bytes": 24384
+  },
+  {
+   "line": 15,
+   "file": "day27-line015.mp3",
+   "sentence_id": "tr-b2-day27-s15",
+   "fr": "Teknik direktör kadroyu değiştirdi.",
+   "ar": "المدير الفني غير التشكيلة",
+   "bytes": 16128
+  }
+ ]
+}
