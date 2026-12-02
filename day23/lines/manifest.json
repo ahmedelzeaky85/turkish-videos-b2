@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 23,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "tr-b2-day23-s01",
+   "fr": "İstanbul birçok medeniyete ev sahipliği yaptı.",
+   "ar": "إسطنبول استضافت حضارات كتير",
+   "bytes": 25152
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "tr-b2-day23-s02",
+   "fr": "Osmanlı İmparatorluğu altı yüzyıl hüküm sürdü.",
+   "ar": "الدولة العثمانية حكمت ستمية سنة",
+   "bytes": 26112
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "tr-b2-day23-s03",
+   "fr": "Cumhuriyet bin dokuz yüz yirmi üçte ilan edildi.",
+   "ar": "الجمهورية اتعلنت سنة ألف وتسعمية تلاتة وعشرين",
+   "bytes": 25344
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "tr-b2-day23-s04",
+   "fr": "Anadolu toprakları tarih öncesi dönemden beri yerleşim yeri.",
+   "ar": "أرض الأناضول مأهولة من قبل التاريخ",
+   "bytes": 30144
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "tr-b2-day23-s05",
+   "fr": "Topkapı Sarayı yıllarca yönetim merkeziydi.",
+   "ar": "قصر توبكابي كان مركز الحكم سنين طويلة",
+   "bytes": 25344
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "tr-b2-day23-s06",
+   "fr": "Tarihi eser kaçakçılığı büyük bir sorun.",
+   "ar": "تهريب الآثار مشكلة كبيرة",
+   "bytes": 21888
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "tr-b2-day23-s07",
+   "fr": "Savaş yıllarında halk büyük fedakârlıklar yaptı.",
+   "ar": "الشعب قدم تضحيات كبيرة في سنين الحرب",
+   "bytes": 25728
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "tr-b2-day23-s08",
+   "fr": "Kurtuluş Savaşı milletin direniş destanıdır.",
+   "ar": "حرب الاستقلال ملحمة مقاومة الشعب",
+   "bytes": 25728
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "tr-b2-day23-s09",
+   "fr": "Arkeolojik kazılarda yeni buluntular çıktı.",
+   "ar": "الحفريات الأثرية طلعت باكتشافات جديدة",
+   "bytes": 19968
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "tr-b2-day23-s10",
+   "fr": "Tarih dersi sadece ezber değildir.",
+   "ar": "درس التاريخ مش مجرد حفظ",
+   "bytes": 19968
+  },
+  {
+   "line": 11,
+   "file": "day23-line011.mp3",
+   "sentence_id": "tr-b2-day23-s11",
+   "fr": "Selçuklu mimarisi hâlâ hayranlık uyandırıyor.",
+   "ar": "العمارة السلجوقية لسه بتبهر الناس",
+   "bytes": 27072
+  },
+  {
+   "line": 12,
+   "file": "day23-line012.mp3",
+   "sentence_id": "tr-b2-day23-s12",
+   "fr": "Geçmişi bilmeyen geleceği kuramaz.",
+   "ar": "اللي مش عارف ماضيه مش هيقدر يبني مستقبله",
+   "bytes": 19584
+  },
+  {
+   "line": 13,
+   "file": "day23-line013.mp3",
+   "sentence_id": "tr-b2-day23-s13",
+   "fr": "Müzelerdeki eserler kültürel mirasımızdır.",
+   "ar": "الآثار في المتاحف تراثنا الحضاري",
+   "bytes": 26112
+  },
+  {
+   "line": 14,
+   "file": "day23-line014.mp3",
+   "sentence_id": "tr-b2-day23-s14",
+   "fr": "Tarih kitaplarında bu olay farklı anlatılıyor.",
+   "ar": "الحدث ده متروي بشكل مختلف في كتب التاريخ",
+   "bytes": 24384
+  },
+  {
+   "line": 15,
+   "file": "day23-line015.mp3",
+   "sentence_id": "tr-b2-day23-s15",
+   "fr": "Şehir surları yıllara direniyor.",
+   "ar": "أسوار المدينة صامدة قدام السنين",
+   "bytes": 18624
+  }
+ ]
+}
