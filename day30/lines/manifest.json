@@ -1,0 +1,1656 @@
+{
+ "level": "b2",
+ "day": 30,
+ "count": 206,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "tr-b2-day30r-001",
+   "fr": "Seviyenin büyük tekrarına hoş geldiniz.",
+   "ar": "أهلاً بيك في المراجعة الكبيرة للمستوى",
+   "bytes": 20352
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "tr-b2-day30r-002",
+   "fr": "Her günün en önemli cümlelerini birlikte tekrar edeceğiz.",
+   "ar": "هنراجع مع بعض أهم جمل كل يوم",
+   "bytes": 27648
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "tr-b2-day30r-003",
+   "fr": "Hazırsan başlayalım.",
+   "ar": "لو مستعد، يلا نبدأ",
+   "bytes": 12288
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "tr-b2-day30r-004",
+   "fr": "Gün 1 : İleri edilgen yapı.",
+   "ar": "اليوم 1 : المبني للمجهول المتقدم",
+   "bytes": 20928
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "tr-b2-day30r-005",
+   "fr": "Yeni havaalanının gelecek yıl açılması bekleniyor.",
+   "ar": "من المتوقع إن المطار الجديد يتفتح السنة الجاية",
+   "bytes": 25152
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "tr-b2-day30r-006",
+   "fr": "Bu konuda gerekli çalışmalar sürdürülmektedir.",
+   "ar": "الدراسات اللازمة في الموضوع ده شغالة دلوقتي",
+   "bytes": 25728
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "tr-b2-day30r-007",
+   "fr": "Sonuçlar kamuoyuyla paylaşılacaktır.",
+   "ar": "النتايج هتتنشر للناس",
+   "bytes": 22272
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "tr-b2-day30r-008",
+   "fr": "Kararın yarın resmen açıklanacağı söyleniyor.",
+   "ar": "بيقولوا إن القرار هيتعلن رسمي بكرة",
+   "bytes": 23232
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "tr-b2-day30r-009",
+   "fr": "Sorunun kısa sürede çözüleceği umuluyor.",
+   "ar": "مأمول إن المشكلة تتحل في وقت قصير",
+   "bytes": 21888
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "tr-b2-day30r-010",
+   "fr": "Bu yasa teklifi mecliste görüşülmeye devam ediyor.",
+   "ar": "اقتراح القانون ده لسه بيتناقش في البرلمان",
+   "bytes": 25152
+  },
+  {
+   "line": 11,
+   "file": "day30-line011.mp3",
+   "sentence_id": "tr-b2-day30r-011",
+   "fr": "Tarihi eserlerin korunması için önlem alınacak.",
+   "ar": "هيتاخد إجراءات علشان نحافظ على الآثار",
+   "bytes": 27072
+  },
+  {
+   "line": 12,
+   "file": "day30-line012.mp3",
+   "sentence_id": "tr-b2-day30r-012",
+   "fr": "Gün 2 : Gerçek dışı koşul.",
+   "ar": "اليوم 2 : الجمل الشرطية غير الواقعية",
+   "bytes": 22272
+  },
+  {
+   "line": 13,
+   "file": "day30-line013.mp3",
+   "sentence_id": "tr-b2-day30r-013",
+   "fr": "Zamanında gelseydik uçağı kaçırmazdık.",
+   "ar": "لو كنا جينا بدري كنا لحقنا الطيارة",
+   "bytes": 23424
+  },
+  {
+   "line": 14,
+   "file": "day30-line014.mp3",
+   "sentence_id": "tr-b2-day30r-014",
+   "fr": "Keşke daha fazla çalışsaydım.",
+   "ar": "يا ريتني كنت ذاكرت أكتر",
+   "bytes": 17664
+  },
+  {
+   "line": 15,
+   "file": "day30-line015.mp3",
+   "sentence_id": "tr-b2-day30r-015",
+   "fr": "O gün erken çıkmasaydık kazaya yakalanırdık.",
+   "ar": "لو ما كنا طلعنا بدري اليوم ده، كنا دخلنا في الحادثة",
+   "bytes": 26112
+  },
+  {
+   "line": 16,
+   "file": "day30-line016.mp3",
+   "sentence_id": "tr-b2-day30r-016",
+   "fr": "Bir gün her şeyin değişeceğini düşünür müydün?",
+   "ar": "كنت تفتكر إن كل حاجة ممكن تتغير؟",
+   "bytes": 22848
+  },
+  {
+   "line": 17,
+   "file": "day30-line017.mp3",
+   "sentence_id": "tr-b2-day30r-017",
+   "fr": "Otobüs gecikmeseydi toplantıya yetişirdim.",
+   "ar": "لو الأتوبيس ما اتأخرش، كنت لحقت الاجتماع",
+   "bytes": 23232
+  },
+  {
+   "line": 18,
+   "file": "day30-line018.mp3",
+   "sentence_id": "tr-b2-day30r-018",
+   "fr": "Hava güzel olsaydı denize girerdik.",
+   "ar": "لو الجو كان حلو، كنا نزلنا البحر",
+   "bytes": 19008
+  },
+  {
+   "line": 19,
+   "file": "day30-line019.mp3",
+   "sentence_id": "tr-b2-day30r-019",
+   "fr": "Elimde imkân olsaydı hepinize yardım ederdim.",
+   "ar": "لو عندي إمكانية، كنت ساعدتكم كلكم",
+   "bytes": 26112
+  },
+  {
+   "line": 20,
+   "file": "day30-line020.mp3",
+   "sentence_id": "tr-b2-day30r-020",
+   "fr": "Gün 3 : Dolaylı anlatım.",
+   "ar": "اليوم 3 : الكلام غير المباشر",
+   "bytes": 17664
+  },
+  {
+   "line": 21,
+   "file": "day30-line021.mp3",
+   "sentence_id": "tr-b2-day30r-021",
+   "fr": "Müdür, toplantının ertelendiğini söyledi.",
+   "ar": "المدير قال إن الاجتماع اتأجل",
+   "bytes": 23424
+  },
+  {
+   "line": 22,
+   "file": "day30-line022.mp3",
+   "sentence_id": "tr-b2-day30r-022",
+   "fr": "Arkadaşım, yeni bir iş bulduğunu anlattı.",
+   "ar": "صاحبي حكالي إنه لقى شغل جديد",
+   "bytes": 20352
+  },
+  {
+   "line": 23,
+   "file": "day30-line023.mp3",
+   "sentence_id": "tr-b2-day30r-023",
+   "fr": "Gazete, fiyatların artacağını yazdı.",
+   "ar": "الجورنال كتب إن الأسعار هتزيد",
+   "bytes": 19392
+  },
+  {
+   "line": 24,
+   "file": "day30-line024.mp3",
+   "sentence_id": "tr-b2-day30r-024",
+   "fr": "Patron, zam yapılacağını müjdeledi.",
+   "ar": "المدير بشرنا إن في زيادة جاية",
+   "bytes": 19584
+  },
+  {
+   "line": 25,
+   "file": "day30-line025.mp3",
+   "sentence_id": "tr-b2-day30r-025",
+   "fr": "Polis, yolun kapalı olduğunu bildirdi.",
+   "ar": "البوليس قال إن الطريق مقفول",
+   "bytes": 20544
+  },
+  {
+   "line": 26,
+   "file": "day30-line026.mp3",
+   "sentence_id": "tr-b2-day30r-026",
+   "fr": "Rehber, müzenin pazartesi kapalı olduğunu açıkladı.",
+   "ar": "المرشد وضح إن المتحف مقفول يوم الاتنين",
+   "bytes": 29184
+  },
+  {
+   "line": 27,
+   "file": "day30-line027.mp3",
+   "sentence_id": "tr-b2-day30r-027",
+   "fr": "Arkadaşım, bana yardım edeceğine söz verdi.",
+   "ar": "صاحبي وعدني إنه هيساعدني",
+   "bytes": 23808
+  },
+  {
+   "line": 28,
+   "file": "day30-line028.mp3",
+   "sentence_id": "tr-b2-day30r-028",
+   "fr": "Gün 4 : Rağmen ve sayesinde.",
+   "ar": "اليوم 4 : الاعتراض والسبب",
+   "bytes": 25344
+  },
+  {
+   "line": 29,
+   "file": "day30-line029.mp3",
+   "sentence_id": "tr-b2-day30r-029",
+   "fr": "Yağmura rağmen maç oynandı.",
+   "ar": "رغم المطر، الماتش اتلعب",
+   "bytes": 18048
+  },
+  {
+   "line": 30,
+   "file": "day30-line030.mp3",
+   "sentence_id": "tr-b2-day30r-030",
+   "fr": "Senin sayende işi bitirdim.",
+   "ar": "بفضلك خلصت الشغل",
+   "bytes": 16512
+  },
+  {
+   "line": 31,
+   "file": "day30-line031.mp3",
+   "sentence_id": "tr-b2-day30r-031",
+   "fr": "Tecrübesi sayesinde hemen iş buldu.",
+   "ar": "بفضل خبرته لقى شغل على طول",
+   "bytes": 20928
+  },
+  {
+   "line": 32,
+   "file": "day30-line032.mp3",
+   "sentence_id": "tr-b2-day30r-032",
+   "fr": "Azmi sayesinde bütün engelleri aştı.",
+   "ar": "بفضل إصراره عدى كل العقبات",
+   "bytes": 21504
+  },
+  {
+   "line": 33,
+   "file": "day30-line033.mp3",
+   "sentence_id": "tr-b2-day30r-033",
+   "fr": "Ekonomik kriz yüzünden birçok işyeri kapandı.",
+   "ar": "بسبب الأزمة الاقتصادية محلات كتير قفلت",
+   "bytes": 25152
+  },
+  {
+   "line": 34,
+   "file": "day30-line034.mp3",
+   "sentence_id": "tr-b2-day30r-034",
+   "fr": "Yoğun çalışma yüzünden tatil yapamadım.",
+   "ar": "بسبب الشغل الكتير ما خدتش إجازة",
+   "bytes": 19584
+  },
+  {
+   "line": 35,
+   "file": "day30-line035.mp3",
+   "sentence_id": "tr-b2-day30r-035",
+   "fr": "Desteğiniz olmasaydı başaramazdım.",
+   "ar": "من غير مساعدتكم ما كنتش هقدر",
+   "bytes": 19392
+  },
+  {
+   "line": 36,
+   "file": "day30-line036.mp3",
+   "sentence_id": "tr-b2-day30r-036",
+   "fr": "Gün 5 : İş ve yönetim dili.",
+   "ar": "اليوم 5 : لغة العمل والإدارة",
+   "bytes": 22272
+  },
+  {
+   "line": 37,
+   "file": "day30-line037.mp3",
+   "sentence_id": "tr-b2-day30r-037",
+   "fr": "Şirketimiz bu yıl ihracatını artırdı.",
+   "ar": "شركتنا السنة دي زودت صادراتها",
+   "bytes": 23232
+  },
+  {
+   "line": 38,
+   "file": "day30-line038.mp3",
+   "sentence_id": "tr-b2-day30r-038",
+   "fr": "Toplantıda önemli kararlar alındı.",
+   "ar": "في الاجتماع اتاخدت قرارات مهمة",
+   "bytes": 19392
+  },
+  {
+   "line": 39,
+   "file": "day30-line039.mp3",
+   "sentence_id": "tr-b2-day30r-039",
+   "fr": "Bu ayki satış hedeflerimizi aştık.",
+   "ar": "عدينا أهداف المبيعات بتاعة الشهر ده",
+   "bytes": 22272
+  },
+  {
+   "line": 40,
+   "file": "day30-line040.mp3",
+   "sentence_id": "tr-b2-day30r-040",
+   "fr": "Proje bütçesi onaylandı.",
+   "ar": "ميزانية المشروع اتوافق عليها",
+   "bytes": 14784
+  },
+  {
+   "line": 41,
+   "file": "day30-line041.mp3",
+   "sentence_id": "tr-b2-day30r-041",
+   "fr": "Yıllık rapor yönetim kuruluna sunuldu.",
+   "ar": "التقرير السنوي اتقدم لمجلس الإدارة",
+   "bytes": 21888
+  },
+  {
+   "line": 42,
+   "file": "day30-line042.mp3",
+   "sentence_id": "tr-b2-day30r-042",
+   "fr": "Şirket politikası gereği mesai saatleri değişti.",
+   "ar": "حسب سياسة الشركة، مواعيد الشغل اتغيرت",
+   "bytes": 25344
+  },
+  {
+   "line": 43,
+   "file": "day30-line043.mp3",
+   "sentence_id": "tr-b2-day30r-043",
+   "fr": "Kriz yönetimi konusunda eğitim aldık.",
+   "ar": "خدنا تدريب في إدارة الأزمات",
+   "bytes": 19968
+  },
+  {
+   "line": 44,
+   "file": "day30-line044.mp3",
+   "sentence_id": "tr-b2-day30r-044",
+   "fr": "Gün 7 : Sosyal medya.",
+   "ar": "اليوم 7 : وسائل التواصل الاجتماعي",
+   "bytes": 19008
+  },
+  {
+   "line": 45,
+   "file": "day30-line045.mp3",
+   "sentence_id": "tr-b2-day30r-045",
+   "fr": "Sosyal medya hayatımızın bir parçası oldu.",
+   "ar": "السوشيال ميديا بقت جزء من حياتنا",
+   "bytes": 22464
+  },
+  {
+   "line": 46,
+   "file": "day30-line046.mp3",
+   "sentence_id": "tr-b2-day30r-046",
+   "fr": "Haberin doğruluğunu kontrol etmeden paylaşma.",
+   "ar": "ما تشاركش الخبر قبل ما تتأكد إنه صح",
+   "bytes": 22272
+  },
+  {
+   "line": 47,
+   "file": "day30-line047.mp3",
+   "sentence_id": "tr-b2-day30r-047",
+   "fr": "Bu hesap sahte çıktı.",
+   "ar": "الحساب ده طلع مزور",
+   "bytes": 14592
+  },
+  {
+   "line": 48,
+   "file": "day30-line048.mp3",
+   "sentence_id": "tr-b2-day30r-048",
+   "fr": "Fenomenlerin gençler üzerindeki etkisi büyük.",
+   "ar": "تأثير المشاهير على الشباب كبير",
+   "bytes": 24192
+  },
+  {
+   "line": 49,
+   "file": "day30-line049.mp3",
+   "sentence_id": "tr-b2-day30r-049",
+   "fr": "İnternet bağımlılığı ciddi bir sorun.",
+   "ar": "إدمان النت مشكلة جدية",
+   "bytes": 21312
+  },
+  {
+   "line": 50,
+   "file": "day30-line050.mp3",
+   "sentence_id": "tr-b2-day30r-050",
+   "fr": "Siber zorbalığa karşı dikkatli olmalıyız.",
+   "ar": "لازم ننتبه للتنمر الإلكتروني",
+   "bytes": 21504
+  },
+  {
+   "line": 51,
+   "file": "day30-line051.mp3",
+   "sentence_id": "tr-b2-day30r-051",
+   "fr": "Sanal dünya gerçek hayatın yerini tutamaz.",
+   "ar": "العالم الافتراضي مش ممكن يعوض الحياة الحقيقية",
+   "bytes": 24768
+  },
+  {
+   "line": 52,
+   "file": "day30-line052.mp3",
+   "sentence_id": "tr-b2-day30r-052",
+   "fr": "Gün 8 : Çalışma hayatı.",
+   "ar": "اليوم 8 : العمل والمجتمع",
+   "bytes": 22464
+  },
+  {
+   "line": 53,
+   "file": "day30-line053.mp3",
+   "sentence_id": "tr-b2-day30r-053",
+   "fr": "Uzaktan çalışma giderek yaygınlaşıyor.",
+   "ar": "الشغل عن بعد بيزيد انتشار",
+   "bytes": 22272
+  },
+  {
+   "line": 54,
+   "file": "day30-line054.mp3",
+   "sentence_id": "tr-b2-day30r-054",
+   "fr": "Genç işsizliği önemli bir toplumsal sorun.",
+   "ar": "بطالة الشباب مشكلة اجتماعية مهمة",
+   "bytes": 23424
+  },
+  {
+   "line": 55,
+   "file": "day30-line055.mp3",
+   "sentence_id": "tr-b2-day30r-055",
+   "fr": "İş güvenliği her çalışanın hakkıdır.",
+   "ar": "أمان الشغل حق لكل موظف",
+   "bytes": 21888
+  },
+  {
+   "line": 56,
+   "file": "day30-line056.mp3",
+   "sentence_id": "tr-b2-day30r-056",
+   "fr": "Sendikalar çalışan haklarını savunur.",
+   "ar": "النقابات بتدافع عن حقوق الشغالين",
+   "bytes": 17664
+  },
+  {
+   "line": 57,
+   "file": "day30-line057.mp3",
+   "sentence_id": "tr-b2-day30r-057",
+   "fr": "Staj deneyimi iş bulmayı kolaylaştırıyor.",
+   "ar": "التدريب بيسهل إيجاد شغل",
+   "bytes": 22848
+  },
+  {
+   "line": 58,
+   "file": "day30-line058.mp3",
+   "sentence_id": "tr-b2-day30r-058",
+   "fr": "Kadınların iş hayatına katılımı artmalı.",
+   "ar": "مشاركة الستات في شغل السوق لازم تزيد",
+   "bytes": 21888
+  },
+  {
+   "line": 59,
+   "file": "day30-line059.mp3",
+   "sentence_id": "tr-b2-day30r-059",
+   "fr": "İş yerinde motivasyon çok önemli.",
+   "ar": "الحافز في الشغل مهم أوي",
+   "bytes": 18624
+  },
+  {
+   "line": 60,
+   "file": "day30-line060.mp3",
+   "sentence_id": "tr-b2-day30r-060",
+   "fr": "Gün 9 : Bilim ve teknoloji.",
+   "ar": "اليوم 9 : العلم والتكنولوجيا",
+   "bytes": 20544
+  },
+  {
+   "line": 61,
+   "file": "day30-line061.mp3",
+   "sentence_id": "tr-b2-day30r-061",
+   "fr": "Bilim insanları yeni bir tedavi yöntemi geliştirdi.",
+   "ar": "العلماء طوروا طريقة علاج جديدة",
+   "bytes": 25728
+  },
+  {
+   "line": 62,
+   "file": "day30-line062.mp3",
+   "sentence_id": "tr-b2-day30r-062",
+   "fr": "Teknoloji hayatımızı kökten değiştirdi.",
+   "ar": "التكنولوجيا غيرت حياتنا من الجذور",
+   "bytes": 23424
+  },
+  {
+   "line": 63,
+   "file": "day30-line063.mp3",
+   "sentence_id": "tr-b2-day30r-063",
+   "fr": "Robotlar fabrikalarda insan gücünün yerini alıyor.",
+   "ar": "الروبوتات بتحل محل الإنسان في المصانع",
+   "bytes": 28608
+  },
+  {
+   "line": 64,
+   "file": "day30-line064.mp3",
+   "sentence_id": "tr-b2-day30r-064",
+   "fr": "Bilimsel çalışmalar sabır gerektirir.",
+   "ar": "الأبحاث العلمية محتاجة صبر",
+   "bytes": 21504
+  },
+  {
+   "line": 65,
+   "file": "day30-line065.mp3",
+   "sentence_id": "tr-b2-day30r-065",
+   "fr": "Veri güvenliği çağımızın en önemli konularından.",
+   "ar": "أمن البيانات من أهم مواضيع عصرنا",
+   "bytes": 25344
+  },
+  {
+   "line": 66,
+   "file": "day30-line066.mp3",
+   "sentence_id": "tr-b2-day30r-066",
+   "fr": "Genetik çalışmalar umut vaat ediyor.",
+   "ar": "الدراسات الجينية واعدة",
+   "bytes": 18624
+  },
+  {
+   "line": 67,
+   "file": "day30-line067.mp3",
+   "sentence_id": "tr-b2-day30r-067",
+   "fr": "İcatların çoğu ihtiyaçtan doğar.",
+   "ar": "أغلب الاختراعات بتيجي من الحاجة",
+   "bytes": 22272
+  },
+  {
+   "line": 68,
+   "file": "day30-line068.mp3",
+   "sentence_id": "tr-b2-day30r-068",
+   "fr": "Gün 10 : Ekonomi.",
+   "ar": "اليوم 10 : الاقتصاد",
+   "bytes": 16512
+  },
+  {
+   "line": 69,
+   "file": "day30-line069.mp3",
+   "sentence_id": "tr-b2-day30r-069",
+   "fr": "Enflasyon halkın alım gücünü düşürdü.",
+   "ar": "التضخم قلل قدرة الناس الشرائية",
+   "bytes": 23808
+  },
+  {
+   "line": 70,
+   "file": "day30-line070.mp3",
+   "sentence_id": "tr-b2-day30r-070",
+   "fr": "Merkez bankası faiz oranlarını değiştirdi.",
+   "ar": "البنك المركزي غير أسعار الفايدة",
+   "bytes": 21312
+  },
+  {
+   "line": 71,
+   "file": "day30-line071.mp3",
+   "sentence_id": "tr-b2-day30r-071",
+   "fr": "İşsizlik oranı geçen aya göre düştü.",
+   "ar": "نسبة البطالة نزلت عن الشهر اللي فات",
+   "bytes": 19968
+  },
+  {
+   "line": 72,
+   "file": "day30-line072.mp3",
+   "sentence_id": "tr-b2-day30r-072",
+   "fr": "Devlet yeni yatırım teşvikleri açıkladı.",
+   "ar": "الدولة أعلنت حوافز استثمار جديدة",
+   "bytes": 20352
+  },
+  {
+   "line": 73,
+   "file": "day30-line073.mp3",
+   "sentence_id": "tr-b2-day30r-073",
+   "fr": "Vergi indirimi tüketiciye yansımadı.",
+   "ar": "تخفيض الضرايب ما وصلش للمستهلك",
+   "bytes": 22848
+  },
+  {
+   "line": 74,
+   "file": "day30-line074.mp3",
+   "sentence_id": "tr-b2-day30r-074",
+   "fr": "Yerli üretimi desteklemek önemli.",
+   "ar": "دعم الإنتاج المحلي مهم",
+   "bytes": 18048
+  },
+  {
+   "line": 75,
+   "file": "day30-line075.mp3",
+   "sentence_id": "tr-b2-day30r-075",
+   "fr": "Genç girişimcilere kredi imkânı sağlanıyor.",
+   "ar": "في إتاحة قروض لأصحاب المشاريع الشباب",
+   "bytes": 22848
+  },
+  {
+   "line": 76,
+   "file": "day30-line076.mp3",
+   "sentence_id": "tr-b2-day30r-076",
+   "fr": "Gün 11 : Hukuk.",
+   "ar": "اليوم 11 : الحقوق والقانون",
+   "bytes": 15744
+  },
+  {
+   "line": 77,
+   "file": "day30-line077.mp3",
+   "sentence_id": "tr-b2-day30r-077",
+   "fr": "Herkes kanun önünde eşittir.",
+   "ar": "الكل متساوي قدام القانون",
+   "bytes": 20544
+  },
+  {
+   "line": 78,
+   "file": "day30-line078.mp3",
+   "sentence_id": "tr-b2-day30r-078",
+   "fr": "Sanık delil yetersizliğinden beraat etti.",
+   "ar": "المتهم اتبرأ لعدم كفاية الأدلة",
+   "bytes": 20928
+  },
+  {
+   "line": 79,
+   "file": "day30-line079.mp3",
+   "sentence_id": "tr-b2-day30r-079",
+   "fr": "Yeni yasa önümüzdeki ay yürürlüğe giriyor.",
+   "ar": "القانون الجديد هيدخل حيز التنفيذ الشهر الجاي",
+   "bytes": 22272
+  },
+  {
+   "line": 80,
+   "file": "day30-line080.mp3",
+   "sentence_id": "tr-b2-day30r-080",
+   "fr": "Tanıklar ifade vermeye çağrıldı.",
+   "ar": "الشهود اتطالبوا يدلوا بشهادتهم",
+   "bytes": 18624
+  },
+  {
+   "line": 81,
+   "file": "day30-line081.mp3",
+   "sentence_id": "tr-b2-day30r-081",
+   "fr": "Basın özgürlüğü demokrasinin temelidir.",
+   "ar": "حرية الصحافة أساس الديمقراطية",
+   "bytes": 23808
+  },
+  {
+   "line": 82,
+   "file": "day30-line082.mp3",
+   "sentence_id": "tr-b2-day30r-082",
+   "fr": "Adaletin gecikmesi güveni zedeliyor.",
+   "ar": "تأخر العدالة بيهز الثقة",
+   "bytes": 20928
+  },
+  {
+   "line": 83,
+   "file": "day30-line083.mp3",
+   "sentence_id": "tr-b2-day30r-083",
+   "fr": "Hukuki süreç uzun sürebilir.",
+   "ar": "الإجراءات القانونية ممكن تاخد وقت طويل",
+   "bytes": 17664
+  },
+  {
+   "line": 84,
+   "file": "day30-line084.mp3",
+   "sentence_id": "tr-b2-day30r-084",
+   "fr": "Gün 13 : Çevre ve iklim.",
+   "ar": "اليوم 13 : البيئة والمناخ",
+   "bytes": 22272
+  },
+  {
+   "line": 85,
+   "file": "day30-line085.mp3",
+   "sentence_id": "tr-b2-day30r-085",
+   "fr": "İklim değişikliği bütün dünyayı etkiliyor.",
+   "ar": "تغير المناخ بيأثر على العالم كله",
+   "bytes": 21312
+  },
+  {
+   "line": 86,
+   "file": "day30-line086.mp3",
+   "sentence_id": "tr-b2-day30r-086",
+   "fr": "Yenilenebilir enerji kaynaklarına yatırım şart.",
+   "ar": "الاستثمار في الطاقة المتجددة ضروري",
+   "bytes": 24384
+  },
+  {
+   "line": 87,
+   "file": "day30-line087.mp3",
+   "sentence_id": "tr-b2-day30r-087",
+   "fr": "Kuraklık tarımı olumsuz etkiliyor.",
+   "ar": "الجفاف بيأثر سلبي على الزراعة",
+   "bytes": 19584
+  },
+  {
+   "line": 88,
+   "file": "day30-line088.mp3",
+   "sentence_id": "tr-b2-day30r-088",
+   "fr": "Hava kirliliği büyük şehirlerin en önemli sorunu.",
+   "ar": "تلوث الهوا أهم مشكلة في المدن الكبيرة",
+   "bytes": 22464
+  },
+  {
+   "line": 89,
+   "file": "day30-line089.mp3",
+   "sentence_id": "tr-b2-day30r-089",
+   "fr": "Nesli tükenen türlerin korunması gerekiyor.",
+   "ar": "لازم حماية الكائنات المهددة بالانقراض",
+   "bytes": 23808
+  },
+  {
+   "line": 90,
+   "file": "day30-line090.mp3",
+   "sentence_id": "tr-b2-day30r-090",
+   "fr": "Doğal afetlere karşı hazırlıklı olmalıyız.",
+   "ar": "لازم نكون مستعدين للكوارث الطبيعية",
+   "bytes": 23232
+  },
+  {
+   "line": 91,
+   "file": "day30-line091.mp3",
+   "sentence_id": "tr-b2-day30r-091",
+   "fr": "Çevre bilinci küçük yaşta kazandırılmalı.",
+   "ar": "الوعي البيئي لازم يتغرس من صغر السن",
+   "bytes": 23232
+  },
+  {
+   "line": 92,
+   "file": "day30-line092.mp3",
+   "sentence_id": "tr-b2-day30r-092",
+   "fr": "Gün 14 : Siyaset ve seçimler.",
+   "ar": "اليوم 14 : السياسة والانتخابات",
+   "bytes": 29184
+  },
+  {
+   "line": 93,
+   "file": "day30-line093.mp3",
+   "sentence_id": "tr-b2-day30r-093",
+   "fr": "Seçimlerde oy kullanmak vatandaşlık görevidir.",
+   "ar": "التصويت في الانتخابات واجب كل مواطن",
+   "bytes": 27072
+  },
+  {
+   "line": 94,
+   "file": "day30-line094.mp3",
+   "sentence_id": "tr-b2-day30r-094",
+   "fr": "Seçim sonuçları gece yarısı açıklandı.",
+   "ar": "نتايج الانتخابات اتعلنت نص الليل",
+   "bytes": 20352
+  },
+  {
+   "line": 95,
+   "file": "day30-line095.mp3",
+   "sentence_id": "tr-b2-day30r-095",
+   "fr": "Katılım oranı beklenenden yüksek çıktı.",
+   "ar": "نسبة المشاركة طلعت أعلى من المتوقع",
+   "bytes": 21504
+  },
+  {
+   "line": 96,
+   "file": "day30-line096.mp3",
+   "sentence_id": "tr-b2-day30r-096",
+   "fr": "Muhalefet hükûmetin politikalarını eleştirdi.",
+   "ar": "المعارضة انتقدت سياسات الحكومة",
+   "bytes": 26688
+  },
+  {
+   "line": 97,
+   "file": "day30-line097.mp3",
+   "sentence_id": "tr-b2-day30r-097",
+   "fr": "Vatandaşlar ekonomik sorunlara çözüm bekliyor.",
+   "ar": "المواطنين مستنيين حل للمشاكل الاقتصادية",
+   "bytes": 24768
+  },
+  {
+   "line": 98,
+   "file": "day30-line098.mp3",
+   "sentence_id": "tr-b2-day30r-098",
+   "fr": "Kamuoyu araştırmaları her hafta yayımlanıyor.",
+   "ar": "استطلاعات الرأي بتتنشر كل أسبوع",
+   "bytes": 22848
+  },
+  {
+   "line": 99,
+   "file": "day30-line099.mp3",
+   "sentence_id": "tr-b2-day30r-099",
+   "fr": "Demokrasi katılımla güçlenir.",
+   "ar": "الديمقراطية بتقوى بالمشاركة",
+   "bytes": 18624
+  },
+  {
+   "line": 100,
+   "file": "day30-line100.mp3",
+   "sentence_id": "tr-b2-day30r-100",
+   "fr": "Gün 15 : Eğitim ve üniversite.",
+   "ar": "اليوم 15 : التعليم والجامعة",
+   "bytes": 24768
+  },
+  {
+   "line": 101,
+   "file": "day30-line101.mp3",
+   "sentence_id": "tr-b2-day30r-101",
+   "fr": "Üniversite sınavına bir milyondan fazla öğrenci girdi.",
+   "ar": "أكتر من مليون طالب دخلوا امتحان الجامعة",
+   "bytes": 27264
+  },
+  {
+   "line": 102,
+   "file": "day30-line102.mp3",
+   "sentence_id": "tr-b2-day30r-102",
+   "fr": "Uzaktan eğitim salgınla birlikte yaygınlaştı.",
+   "ar": "التعليم عن بعد انتشر مع الوبا",
+   "bytes": 23808
+  },
+  {
+   "line": 103,
+   "file": "day30-line103.mp3",
+   "sentence_id": "tr-b2-day30r-103",
+   "fr": "Sınav stresi öğrencilerin başarısını etkiliyor.",
+   "ar": "ضغط الامتحانات بيأثر على مستوى الطلبة",
+   "bytes": 26112
+  },
+  {
+   "line": 104,
+   "file": "day30-line104.mp3",
+   "sentence_id": "tr-b2-day30r-104",
+   "fr": "Akademik kariyer uzun ve zorlu bir yol.",
+   "ar": "المشوار الأكاديمي طريق طويل وصعب",
+   "bytes": 24192
+  },
+  {
+   "line": 105,
+   "file": "day30-line105.mp3",
+   "sentence_id": "tr-b2-day30r-105",
+   "fr": "Tezimi gelecek dönem teslim edeceğim.",
+   "ar": "هسلم الرسالة بتاعتي الترم الجاي",
+   "bytes": 19584
+  },
+  {
+   "line": 106,
+   "file": "day30-line106.mp3",
+   "sentence_id": "tr-b2-day30r-106",
+   "fr": "Eğitimde fırsat eşitliği sağlanmalı.",
+   "ar": "لازم يتوفر تكافؤ الفرص في التعليم",
+   "bytes": 21504
+  },
+  {
+   "line": 107,
+   "file": "day30-line107.mp3",
+   "sentence_id": "tr-b2-day30r-107",
+   "fr": "Mezuniyet töreni haziran ayında yapılacak.",
+   "ar": "حفلة التخرج هتتعمل في يونيو",
+   "bytes": 22464
+  },
+  {
+   "line": 108,
+   "file": "day30-line108.mp3",
+   "sentence_id": "tr-b2-day30r-108",
+   "fr": "Gün 16 : İleri sağlık.",
+   "ar": "اليوم 16 : الطب والصحة المتقدم",
+   "bytes": 21312
+  },
+  {
+   "line": 109,
+   "file": "day30-line109.mp3",
+   "sentence_id": "tr-b2-day30r-109",
+   "fr": "Ameliyat dört saat sürdü ve başarılı geçti.",
+   "ar": "العملية استمرت أربع ساعات ونجحت",
+   "bytes": 26304
+  },
+  {
+   "line": 110,
+   "file": "day30-line110.mp3",
+   "sentence_id": "tr-b2-day30r-110",
+   "fr": "Aşılama çocukları birçok hastalıktan korur.",
+   "ar": "التطعيم بيحمي الأطفال من أمراض كتير",
+   "bytes": 22848
+  },
+  {
+   "line": 111,
+   "file": "day30-line111.mp3",
+   "sentence_id": "tr-b2-day30r-111",
+   "fr": "Hastanede randevu sistemi iyileştirildi.",
+   "ar": "نظام الحجز في المستشفى اتحسن",
+   "bytes": 23232
+  },
+  {
+   "line": 112,
+   "file": "day30-line112.mp3",
+   "sentence_id": "tr-b2-day30r-112",
+   "fr": "Antibiyotikler doktor kontrolünde kullanılmalı.",
+   "ar": "المضادات الحيوية لازم تتاخد تحت إشراف دكتور",
+   "bytes": 24192
+  },
+  {
+   "line": 113,
+   "file": "day30-line113.mp3",
+   "sentence_id": "tr-b2-day30r-113",
+   "fr": "Tıp eğitimi uzun yıllar gerektiriyor.",
+   "ar": "دراسة الطب محتاجة سنين طويلة",
+   "bytes": 22272
+  },
+  {
+   "line": 114,
+   "file": "day30-line114.mp3",
+   "sentence_id": "tr-b2-day30r-114",
+   "fr": "Salgın döneminde hijyen kurallarına uyduk.",
+   "ar": "في فترة الوبا التزمنا بقواعد النضافة",
+   "bytes": 22848
+  },
+  {
+   "line": 115,
+   "file": "day30-line115.mp3",
+   "sentence_id": "tr-b2-day30r-115",
+   "fr": "Yeni ilaç klinik deneylerden geçti.",
+   "ar": "الدوا الجديد عدى التجارب السريرية",
+   "bytes": 21888
+  },
+  {
+   "line": 116,
+   "file": "day30-line116.mp3",
+   "sentence_id": "tr-b2-day30r-116",
+   "fr": "Gün 17 : Kültür ve sanat.",
+   "ar": "اليوم 17 : الثقافة والفن",
+   "bytes": 21504
+  },
+  {
+   "line": 117,
+   "file": "day30-line117.mp3",
+   "sentence_id": "tr-b2-day30r-117",
+   "fr": "Şehir tiyatrosu bu sezon beş yeni oyun sahneliyor.",
+   "ar": "مسرح المدينة بيقدم خمس مسرحيات جديدة الموسم ده",
+   "bytes": 28032
+  },
+  {
+   "line": 118,
+   "file": "day30-line118.mp3",
+   "sentence_id": "tr-b2-day30r-118",
+   "fr": "Türk sineması uluslararası ödüller kazandı.",
+   "ar": "السينما التركية كسبت جوايز دولية",
+   "bytes": 22848
+  },
+  {
+   "line": 119,
+   "file": "day30-line119.mp3",
+   "sentence_id": "tr-b2-day30r-119",
+   "fr": "Klasik müzik konserine bilet bulamadım.",
+   "ar": "ما لقيتش تذاكر لحفلة الموسيقى الكلاسيك",
+   "bytes": 19968
+  },
+  {
+   "line": 120,
+   "file": "day30-line120.mp3",
+   "sentence_id": "tr-b2-day30r-120",
+   "fr": "Romanın film uyarlaması beğeni topladı.",
+   "ar": "الفيلم المأخوذ عن الرواية عجب الناس",
+   "bytes": 21312
+  },
+  {
+   "line": 121,
+   "file": "day30-line121.mp3",
+   "sentence_id": "tr-b2-day30r-121",
+   "fr": "Heykel sanatına olan ilgi artıyor.",
+   "ar": "الاهتمام بفن النحت بيزيد",
+   "bytes": 19968
+  },
+  {
+   "line": 122,
+   "file": "day30-line122.mp3",
+   "sentence_id": "tr-b2-day30r-122",
+   "fr": "Sokak sanatçıları şehre renk katıyor.",
+   "ar": "فنانين الشارع بيضيفوا روح للمدينة",
+   "bytes": 20352
+  },
+  {
+   "line": 123,
+   "file": "day30-line123.mp3",
+   "sentence_id": "tr-b2-day30r-123",
+   "fr": "Sanat eğitimi okullarda zorunlu olmalı.",
+   "ar": "التعليم الفني لازم يكون إجباري في المدارس",
+   "bytes": 20928
+  },
+  {
+   "line": 124,
+   "file": "day30-line124.mp3",
+   "sentence_id": "tr-b2-day30r-124",
+   "fr": "Gün 19 : Medya ve gazetecilik.",
+   "ar": "اليوم 19 : الإعلام والصحافة",
+   "bytes": 27072
+  },
+  {
+   "line": 125,
+   "file": "day30-line125.mp3",
+   "sentence_id": "tr-b2-day30r-125",
+   "fr": "Gazetecilik kamu görevidir.",
+   "ar": "الصحافة خدمة عامة",
+   "bytes": 17472
+  },
+  {
+   "line": 126,
+   "file": "day30-line126.mp3",
+   "sentence_id": "tr-b2-day30r-126",
+   "fr": "Haber kaynağını doğrulamadan yayımlamamalıyız.",
+   "ar": "مش المفروض ننشر قبل ما نتحقق من المصدر",
+   "bytes": 23424
+  },
+  {
+   "line": 127,
+   "file": "day30-line127.mp3",
+   "sentence_id": "tr-b2-day30r-127",
+   "fr": "Dijital medya basılı gazeteleri geride bıraktı.",
+   "ar": "الإعلام الرقمي سبق الجرايد الورقية",
+   "bytes": 26688
+  },
+  {
+   "line": 128,
+   "file": "day30-line128.mp3",
+   "sentence_id": "tr-b2-day30r-128",
+   "fr": "Haber siteleri abonelik modeline geçti.",
+   "ar": "مواقع الأخبار حولت لنظام الاشتراك",
+   "bytes": 21312
+  },
+  {
+   "line": 129,
+   "file": "day30-line129.mp3",
+   "sentence_id": "tr-b2-day30r-129",
+   "fr": "Foto muhabiri ödüllü bir kare yakaladı.",
+   "ar": "المصور الصحفي صور لقطة كسبت جايزة",
+   "bytes": 21888
+  },
+  {
+   "line": 130,
+   "file": "day30-line130.mp3",
+   "sentence_id": "tr-b2-day30r-130",
+   "fr": "Yalan haberle mücadele için ekipler kuruldu.",
+   "ar": "اتعملت فرق لمحاربة الأخبار الكاذبة",
+   "bytes": 22848
+  },
+  {
+   "line": 131,
+   "file": "day30-line131.mp3",
+   "sentence_id": "tr-b2-day30r-131",
+   "fr": "Medya okuryazarlığı okullarda öğretilmeli.",
+   "ar": "التربية الإعلامية لازم تتدرس في المدارس",
+   "bytes": 25152
+  },
+  {
+   "line": 132,
+   "file": "day30-line132.mp3",
+   "sentence_id": "tr-b2-day30r-132",
+   "fr": "Gün 20 : İlişkiler ve duygular.",
+   "ar": "اليوم 20 : العلاقات والمشاعر",
+   "bytes": 24192
+  },
+  {
+   "line": 133,
+   "file": "day30-line133.mp3",
+   "sentence_id": "tr-b2-day30r-133",
+   "fr": "Arkadaşlık emek ister.",
+   "ar": "الصاحب محتاج مجهود",
+   "bytes": 15168
+  },
+  {
+   "line": 134,
+   "file": "day30-line134.mp3",
+   "sentence_id": "tr-b2-day30r-134",
+   "fr": "Kırgınlıkları konuşarak aştık.",
+   "ar": "عدينا الخلاف بالكلام",
+   "bytes": 15552
+  },
+  {
+   "line": 135,
+   "file": "day30-line135.mp3",
+   "sentence_id": "tr-b2-day30r-135",
+   "fr": "Ona karşı dürüst olmalıydım.",
+   "ar": "كان لازم أكون صريح معاه",
+   "bytes": 16704
+  },
+  {
+   "line": 136,
+   "file": "day30-line136.mp3",
+   "sentence_id": "tr-b2-day30r-136",
+   "fr": "Eski arkadaşlarımla bağımı koparmadım.",
+   "ar": "ما قطعتش علاقتي بصحابي القدامى",
+   "bytes": 18624
+  },
+  {
+   "line": 137,
+   "file": "day30-line137.mp3",
+   "sentence_id": "tr-b2-day30r-137",
+   "fr": "Seni her konuda destekliyorum.",
+   "ar": "أنا مساندك في أي حاجة",
+   "bytes": 18624
+  },
+  {
+   "line": 138,
+   "file": "day30-line138.mp3",
+   "sentence_id": "tr-b2-day30r-138",
+   "fr": "Birlikte çok güzel anılar biriktirdik.",
+   "ar": "جمعنا ذكريات حلوة أوي مع بعض",
+   "bytes": 20544
+  },
+  {
+   "line": 139,
+   "file": "day30-line139.mp3",
+   "sentence_id": "tr-b2-day30r-139",
+   "fr": "İyi bir dinleyici olmak önemlidir.",
+   "ar": "كونك مستمع كويس حاجة مهمة",
+   "bytes": 18432
+  },
+  {
+   "line": 140,
+   "file": "day30-line140.mp3",
+   "sentence_id": "tr-b2-day30r-140",
+   "fr": "Gün 21 : Tartışma ve ikna.",
+   "ar": "اليوم 21 : النقاش والإقناع",
+   "bytes": 24768
+  },
+  {
+   "line": 141,
+   "file": "day30-line141.mp3",
+   "sentence_id": "tr-b2-day30r-141",
+   "fr": "Bu konuda seninle aynı fikirde değilim.",
+   "ar": "مش متفق معاك في الموضوع ده",
+   "bytes": 21504
+  },
+  {
+   "line": 142,
+   "file": "day30-line142.mp3",
+   "sentence_id": "tr-b2-day30r-142",
+   "fr": "Karşı tarafı dinlemeden karar verme.",
+   "ar": "ما تحكمش قبل ما تسمع الطرف التاني",
+   "bytes": 19008
+  },
+  {
+   "line": 143,
+   "file": "day30-line143.mp3",
+   "sentence_id": "tr-b2-day30r-143",
+   "fr": "Konuyu başka yere çekiyorsun.",
+   "ar": "إنت بتطلع بره الموضوع",
+   "bytes": 17088
+  },
+  {
+   "line": 144,
+   "file": "day30-line144.mp3",
+   "sentence_id": "tr-b2-day30r-144",
+   "fr": "Eleştiriye açık olmalıyız.",
+   "ar": "لازم نكون متقبلين النقد",
+   "bytes": 15168
+  },
+  {
+   "line": 145,
+   "file": "day30-line145.mp3",
+   "sentence_id": "tr-b2-day30r-145",
+   "fr": "Sakin ol, bağırmadan konuşalım.",
+   "ar": "اهدا، خلينا نتكلم من غير صوت عالي",
+   "bytes": 21504
+  },
+  {
+   "line": 146,
+   "file": "day30-line146.mp3",
+   "sentence_id": "tr-b2-day30r-146",
+   "fr": "Farklı düşünmemiz normal, önemli olan saygı.",
+   "ar": "عادي نختلف في الرأي، المهم الاحترام",
+   "bytes": 26688
+  },
+  {
+   "line": 147,
+   "file": "day30-line147.mp3",
+   "sentence_id": "tr-b2-day30r-147",
+   "fr": "Tartışmadan uzlaşma çıkabilir.",
+   "ar": "ممكن يطلع توافق من النقاش",
+   "bytes": 18048
+  },
+  {
+   "line": 148,
+   "file": "day30-line148.mp3",
+   "sentence_id": "tr-b2-day30r-148",
+   "fr": "Gün 22 : Edebiyat ve şiir.",
+   "ar": "اليوم 22 : الأدب والشعر",
+   "bytes": 23808
+  },
+  {
+   "line": 149,
+   "file": "day30-line149.mp3",
+   "sentence_id": "tr-b2-day30r-149",
+   "fr": "Bu roman beni derinden etkiledi.",
+   "ar": "الرواية دي أثرت فيا بعمق",
+   "bytes": 19968
+  },
+  {
+   "line": 150,
+   "file": "day30-line150.mp3",
+   "sentence_id": "tr-b2-day30r-150",
+   "fr": "Edebiyat toplumun aynasıdır.",
+   "ar": "الأدب مراية المجتمع",
+   "bytes": 18048
+  },
+  {
+   "line": 151,
+   "file": "day30-line151.mp3",
+   "sentence_id": "tr-b2-day30r-151",
+   "fr": "Hikâyeyi bir solukta okudum.",
+   "ar": "قريت القصة في نفس واحد",
+   "bytes": 16512
+  },
+  {
+   "line": 152,
+   "file": "day30-line152.mp3",
+   "sentence_id": "tr-b2-day30r-152",
+   "fr": "Şiir akşamları edebiyatseverleri buluşturuyor.",
+   "ar": "أمسيات الشعر بتجمع محبي الأدب",
+   "bytes": 23808
+  },
+  {
+   "line": 153,
+   "file": "day30-line153.mp3",
+   "sentence_id": "tr-b2-day30r-153",
+   "fr": "Çocuk kitapları hayal gücünü besler.",
+   "ar": "كتب الأطفال بتغذي الخيال",
+   "bytes": 21888
+  },
+  {
+   "line": 154,
+   "file": "day30-line154.mp3",
+   "sentence_id": "tr-b2-day30r-154",
+   "fr": "Kitaplar en sadık dostlardır.",
+   "ar": "الكتب أوفى الأصحاب",
+   "bytes": 19584
+  },
+  {
+   "line": 155,
+   "file": "day30-line155.mp3",
+   "sentence_id": "tr-b2-day30r-155",
+   "fr": "Edebi çeviri özel bir beceri ister.",
+   "ar": "الترجمة الأدبية محتاجة مهارة خاصة",
+   "bytes": 21888
+  },
+  {
+   "line": 156,
+   "file": "day30-line156.mp3",
+   "sentence_id": "tr-b2-day30r-156",
+   "fr": "Gün 23 : Tarih ve uygarlık.",
+   "ar": "اليوم 23 : التاريخ والحضارة",
+   "bytes": 28032
+  },
+  {
+   "line": 157,
+   "file": "day30-line157.mp3",
+   "sentence_id": "tr-b2-day30r-157",
+   "fr": "İstanbul birçok medeniyete ev sahipliği yaptı.",
+   "ar": "إسطنبول استضافت حضارات كتير",
+   "bytes": 28032
+  },
+  {
+   "line": 158,
+   "file": "day30-line158.mp3",
+   "sentence_id": "tr-b2-day30r-158",
+   "fr": "Cumhuriyet bin dokuz yüz yirmi üçte ilan edildi.",
+   "ar": "الجمهورية اتعلنت سنة ألف وتسعمية تلاتة وعشرين",
+   "bytes": 27072
+  },
+  {
+   "line": 159,
+   "file": "day30-line159.mp3",
+   "sentence_id": "tr-b2-day30r-159",
+   "fr": "Tarihi eser kaçakçılığı büyük bir sorun.",
+   "ar": "تهريب الآثار مشكلة كبيرة",
+   "bytes": 23424
+  },
+  {
+   "line": 160,
+   "file": "day30-line160.mp3",
+   "sentence_id": "tr-b2-day30r-160",
+   "fr": "Kurtuluş Savaşı milletin direniş destanıdır.",
+   "ar": "حرب الاستقلال ملحمة مقاومة الشعب",
+   "bytes": 26304
+  },
+  {
+   "line": 161,
+   "file": "day30-line161.mp3",
+   "sentence_id": "tr-b2-day30r-161",
+   "fr": "Tarih dersi sadece ezber değildir.",
+   "ar": "درس التاريخ مش مجرد حفظ",
+   "bytes": 19968
+  },
+  {
+   "line": 162,
+   "file": "day30-line162.mp3",
+   "sentence_id": "tr-b2-day30r-162",
+   "fr": "Müzelerdeki eserler kültürel mirasımızdır.",
+   "ar": "الآثار في المتاحف تراثنا الحضاري",
+   "bytes": 23808
+  },
+  {
+   "line": 163,
+   "file": "day30-line163.mp3",
+   "sentence_id": "tr-b2-day30r-163",
+   "fr": "Şehir surları yıllara direniyor.",
+   "ar": "أسوار المدينة صامدة قدام السنين",
+   "bytes": 17472
+  },
+  {
+   "line": 164,
+   "file": "day30-line164.mp3",
+   "sentence_id": "tr-b2-day30r-164",
+   "fr": "Gün 25 : Felsefe ve düşünce.",
+   "ar": "اليوم 25 : الفلسفة والتفكير",
+   "bytes": 23232
+  },
+  {
+   "line": 165,
+   "file": "day30-line165.mp3",
+   "sentence_id": "tr-b2-day30r-165",
+   "fr": "Felsefe soru sormakla başlar.",
+   "ar": "الفلسفة بتبدأ بالسؤال",
+   "bytes": 20544
+  },
+  {
+   "line": 166,
+   "file": "day30-line166.mp3",
+   "sentence_id": "tr-b2-day30r-166",
+   "fr": "İyi hayat nedir sorusu yüzyıllardır soruluyor.",
+   "ar": "سؤال إيه هي الحياة الكويسة بيتسأل من قرون",
+   "bytes": 27264
+  },
+  {
+   "line": 167,
+   "file": "day30-line167.mp3",
+   "sentence_id": "tr-b2-day30r-167",
+   "fr": "Özgür irade gerçekten var mı?",
+   "ar": "هل في فعلاً إرادة حرة؟",
+   "bytes": 19968
+  },
+  {
+   "line": 168,
+   "file": "day30-line168.mp3",
+   "sentence_id": "tr-b2-day30r-168",
+   "fr": "Etik kararlar her zaman kolay değil.",
+   "ar": "القرارات الأخلاقية مش سهلة دايماً",
+   "bytes": 20928
+  },
+  {
+   "line": 169,
+   "file": "day30-line169.mp3",
+   "sentence_id": "tr-b2-day30r-169",
+   "fr": "Her şeyin cevabını bilmek zorunda değiliz.",
+   "ar": "مش لازم نعرف إجابة كل حاجة",
+   "bytes": 21504
+  },
+  {
+   "line": 170,
+   "file": "day30-line170.mp3",
+   "sentence_id": "tr-b2-day30r-170",
+   "fr": "Adalet nedir sorusu felsefenin temelidir.",
+   "ar": "سؤال إيه هي العدالة أساس الفلسفة",
+   "bytes": 25344
+  },
+  {
+   "line": 171,
+   "file": "day30-line171.mp3",
+   "sentence_id": "tr-b2-day30r-171",
+   "fr": "Gerçeklik algıya göre değişir mi?",
+   "ar": "الحقيقة بتتغير حسب الإدراك؟",
+   "bytes": 19584
+  },
+  {
+   "line": 172,
+   "file": "day30-line172.mp3",
+   "sentence_id": "tr-b2-day30r-172",
+   "fr": "Gün 26 : Göç ve yeni hayat.",
+   "ar": "اليوم 26 : الهجرة والحياة الجديدة",
+   "bytes": 25152
+  },
+  {
+   "line": 173,
+   "file": "day30-line173.mp3",
+   "sentence_id": "tr-b2-day30r-173",
+   "fr": "Göç etmek cesaret ister.",
+   "ar": "الهجرة محتاجة شجاعة",
+   "bytes": 17472
+  },
+  {
+   "line": 174,
+   "file": "day30-line174.mp3",
+   "sentence_id": "tr-b2-day30r-174",
+   "fr": "Dil öğrenmek uyum sürecinin ilk adımı.",
+   "ar": "تعلم اللغة أول خطوة في الاندماج",
+   "bytes": 21888
+  },
+  {
+   "line": 175,
+   "file": "day30-line175.mp3",
+   "sentence_id": "tr-b2-day30r-175",
+   "fr": "İki kültür arasında büyümek zenginliktir.",
+   "ar": "إنك تكبر بين ثقافتين ده غنى",
+   "bytes": 22848
+  },
+  {
+   "line": 176,
+   "file": "day30-line176.mp3",
+   "sentence_id": "tr-b2-day30r-176",
+   "fr": "Mülteciler güvenli bir yaşam arıyor.",
+   "ar": "اللاجئين بيدوروا على حياة آمنة",
+   "bytes": 19392
+  },
+  {
+   "line": 177,
+   "file": "day30-line177.mp3",
+   "sentence_id": "tr-b2-day30r-177",
+   "fr": "Uyum sağlamak kimliği kaybetmek değildir.",
+   "ar": "الاندماج مش معناه إنك تفقد هويتك",
+   "bytes": 23424
+  },
+  {
+   "line": 178,
+   "file": "day30-line178.mp3",
+   "sentence_id": "tr-b2-day30r-178",
+   "fr": "Oturma izni için gerekli belgeleri topladım.",
+   "ar": "جمعت الأوراق المطلوبة لإقامة الإقامة",
+   "bytes": 21312
+  },
+  {
+   "line": 179,
+   "file": "day30-line179.mp3",
+   "sentence_id": "tr-b2-day30r-179",
+   "fr": "Yeni ülkede ilk yıl her şey yabancı geliyor.",
+   "ar": "أول سنة في البلد الجديدة كل حاجة غريبة",
+   "bytes": 26304
+  },
+  {
+   "line": 180,
+   "file": "day30-line180.mp3",
+   "sentence_id": "tr-b2-day30r-180",
+   "fr": "Gün 27 : Spor ve rekabet.",
+   "ar": "اليوم 27 : الرياضة والمنافسة",
+   "bytes": 25344
+  },
+  {
+   "line": 181,
+   "file": "day30-line181.mp3",
+   "sentence_id": "tr-b2-day30r-181",
+   "fr": "Milli takım turnuvada çeyrek finale yükseldi.",
+   "ar": "المنتخب الوطني طلع لربع النهائي في البطولة",
+   "bytes": 25728
+  },
+  {
+   "line": 182,
+   "file": "day30-line182.mp3",
+   "sentence_id": "tr-b2-day30r-182",
+   "fr": "Sporcu olimpiyatlarda rekor kırdı.",
+   "ar": "اللاعب كسر الرقم القياسي في الأولمبياد",
+   "bytes": 23808
+  },
+  {
+   "line": 183,
+   "file": "day30-line183.mp3",
+   "sentence_id": "tr-b2-day30r-183",
+   "fr": "Hakem tartışmalı bir karar verdi.",
+   "ar": "الحكم خد قرار مثير للجدل",
+   "bytes": 19392
+  },
+  {
+   "line": 184,
+   "file": "day30-line184.mp3",
+   "sentence_id": "tr-b2-day30r-184",
+   "fr": "Taraftarlar takımlarına tutkuyla bağlı.",
+   "ar": "الجمهور مرتبط بفرقته بعشق",
+   "bytes": 22272
+  },
+  {
+   "line": 185,
+   "file": "day30-line185.mp3",
+   "sentence_id": "tr-b2-day30r-185",
+   "fr": "Genç sporcular geleceğin yıldızları.",
+   "ar": "اللاعبين الصغيرين نجوم المستقبل",
+   "bytes": 22464
+  },
+  {
+   "line": 186,
+   "file": "day30-line186.mp3",
+   "sentence_id": "tr-b2-day30r-186",
+   "fr": "Kulüp mali krizle boğuşuyor.",
+   "ar": "النادي بيصارع أزمة مالية",
+   "bytes": 17088
+  },
+  {
+   "line": 187,
+   "file": "day30-line187.mp3",
+   "sentence_id": "tr-b2-day30r-187",
+   "fr": "Teknik direktör kadroyu değiştirdi.",
+   "ar": "المدير الفني غير التشكيلة",
+   "bytes": 19392
+  },
+  {
+   "line": 188,
+   "file": "day30-line188.mp3",
+   "sentence_id": "tr-b2-day30r-188",
+   "fr": "Gün 28 : Geleceğin teknolojisi.",
+   "ar": "اليوم 28 : تكنولوجيا المستقبل",
+   "bytes": 24192
+  },
+  {
+   "line": 189,
+   "file": "day30-line189.mp3",
+   "sentence_id": "tr-b2-day30r-189",
+   "fr": "Yapay zekâ günlük hayatın her alanına giriyor.",
+   "ar": "الذكاء الاصطناعي داخل كل مجالات الحياة",
+   "bytes": 24192
+  },
+  {
+   "line": 190,
+   "file": "day30-line190.mp3",
+   "sentence_id": "tr-b2-day30r-190",
+   "fr": "Kuantum bilgisayarlar klasikleri geride bırakacak.",
+   "ar": "كمبيوترات الكوانتم هتسبق التقليدية",
+   "bytes": 24384
+  },
+  {
+   "line": 191,
+   "file": "day30-line191.mp3",
+   "sentence_id": "tr-b2-day30r-191",
+   "fr": "Blokzincir teknolojisi sadece parayla ilgili değil.",
+   "ar": "تقنية البلوك تشين مش بس متعلقة بالفلوس",
+   "bytes": 26304
+  },
+  {
+   "line": 192,
+   "file": "day30-line192.mp3",
+   "sentence_id": "tr-b2-day30r-192",
+   "fr": "Dijital paralar finans dünyasını değiştiriyor.",
+   "ar": "العملات الرقمية بتغير عالم المال",
+   "bytes": 25152
+  },
+  {
+   "line": 193,
+   "file": "day30-line193.mp3",
+   "sentence_id": "tr-b2-day30r-193",
+   "fr": "Akıllı şehirler enerjiyi verimli kullanıyor.",
+   "ar": "المدن الذكية بتستخدم الطاقة بكفاءة",
+   "bytes": 23808
+  },
+  {
+   "line": 194,
+   "file": "day30-line194.mp3",
+   "sentence_id": "tr-b2-day30r-194",
+   "fr": "Teknoloji şirketleri yapay zekâya milyarlar yatırıyor.",
+   "ar": "شركات التكنولوجيا بتستثمر مليارات في الذكاء الاصطناعي",
+   "bytes": 29568
+  },
+  {
+   "line": 195,
+   "file": "day30-line195.mp3",
+   "sentence_id": "tr-b2-day30r-195",
+   "fr": "İnsansız hava araçları tarımda kullanılıyor.",
+   "ar": "الطيارات بدون طيار بتتستخدم في الزراعة",
+   "bytes": 24384
+  },
+  {
+   "line": 196,
+   "file": "day30-line196.mp3",
+   "sentence_id": "tr-b2-day30r-196",
+   "fr": "Gün 29 : Hedefler ve gelecek.",
+   "ar": "اليوم 29 : الأهداف والمستقبل",
+   "bytes": 24768
+  },
+  {
+   "line": 197,
+   "file": "day30-line197.mp3",
+   "sentence_id": "tr-b2-day30r-197",
+   "fr": "Hedefsiz insan rüzgârsız gemi gibidir.",
+   "ar": "الإنسان من غير هدف زي مركب من غير شراع",
+   "bytes": 26688
+  },
+  {
+   "line": 198,
+   "file": "day30-line198.mp3",
+   "sentence_id": "tr-b2-day30r-198",
+   "fr": "Her yıl başında kendime yeni hedefler koyarım.",
+   "ar": "كل أول سنة بحط لنفسي أهداف جديدة",
+   "bytes": 21504
+  },
+  {
+   "line": 199,
+   "file": "day30-line199.mp3",
+   "sentence_id": "tr-b2-day30r-199",
+   "fr": "Küçük adımlar büyük değişimler getirir.",
+   "ar": "الخطوات الصغيرة بتجيب تغييرات كبيرة",
+   "bytes": 22272
+  },
+  {
+   "line": 200,
+   "file": "day30-line200.mp3",
+   "sentence_id": "tr-b2-day30r-200",
+   "fr": "Hayal kurmaktan korkma.",
+   "ar": "ما تخافش تحلم",
+   "bytes": 14784
+  },
+  {
+   "line": 201,
+   "file": "day30-line201.mp3",
+   "sentence_id": "tr-b2-day30r-201",
+   "fr": "Bugün yaptığın şey yarınını belirler.",
+   "ar": "اللي بتعمله النهارده بيحدد بكره بتاعك",
+   "bytes": 21504
+  },
+  {
+   "line": 202,
+   "file": "day30-line202.mp3",
+   "sentence_id": "tr-b2-day30r-202",
+   "fr": "Konfor alanından çıkmak gerekir.",
+   "ar": "لازم تخرج من منطقة الراحة",
+   "bytes": 19008
+  },
+  {
+   "line": 203,
+   "file": "day30-line203.mp3",
+   "sentence_id": "tr-b2-day30r-203",
+   "fr": "Kendine inanmak her şeyin başlangıcı.",
+   "ar": "الثقة بالنفس بداية كل حاجة",
+   "bytes": 24192
+  },
+  {
+   "line": 204,
+   "file": "day30-line204.mp3",
+   "sentence_id": "tr-b2-day30r-204",
+   "fr": "Harika iş çıkardın, seviyeyi bitirdin.",
+   "ar": "عملت شغل جامد، خلصت المستوى",
+   "bytes": 21504
+  },
+  {
+   "line": 205,
+   "file": "day30-line205.mp3",
+   "sentence_id": "tr-b2-day30r-205",
+   "fr": "Her cümleyi sesli tekrar et, görüşürüz.",
+   "ar": "كرر كل جملة بصوت عالي، نتقابل قريب",
+   "bytes": 23232
+  },
+  {
+   "line": 206,
+   "file": "day30-line206.mp3",
+   "sentence_id": "tr-b2-day30r-206",
+   "fr": "Bitti.",
+   "ar": "خلصنا",
+   "bytes": 7488
+  }
+ ]
+}
