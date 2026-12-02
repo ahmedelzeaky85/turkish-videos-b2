@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 22,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "tr-b2-day22-s01",
+   "fr": "Bu roman beni derinden etkiledi.",
+   "ar": "الرواية دي أثرت فيا بعمق",
+   "bytes": 19008
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "tr-b2-day22-s02",
+   "fr": "Şair, vatan sevgisini dizelere dökmüş.",
+   "ar": "الشاعر عبر عن حب الوطن في أبياته",
+   "bytes": 21504
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "tr-b2-day22-s03",
+   "fr": "Edebiyat toplumun aynasıdır.",
+   "ar": "الأدب مراية المجتمع",
+   "bytes": 17088
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "tr-b2-day22-s04",
+   "fr": "Karakterin iç çatışması çok güzel işlenmiş.",
+   "ar": "الصراع الداخلي للشخصية متصور بشكل جميل",
+   "bytes": 27264
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "tr-b2-day22-s05",
+   "fr": "Divan edebiyatı zengin bir mirastır.",
+   "ar": "أدب الديوان تراث غني",
+   "bytes": 23424
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "tr-b2-day22-s06",
+   "fr": "Hikâyeyi bir solukta okudum.",
+   "ar": "قريت القصة في نفس واحد",
+   "bytes": 17088
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "tr-b2-day22-s07",
+   "fr": "Yazar, dili ustalıkla kullanıyor.",
+   "ar": "الكاتب بيستخدم اللغة بمهارة",
+   "bytes": 19392
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "tr-b2-day22-s08",
+   "fr": "Şiir akşamları edebiyatseverleri buluşturuyor.",
+   "ar": "أمسيات الشعر بتجمع محبي الأدب",
+   "bytes": 25344
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "tr-b2-day22-s09",
+   "fr": "Eser yıllar sonra hâlâ güncelliğini koruyor.",
+   "ar": "العمل لسه محتفظ بقيمته بعد سنين",
+   "bytes": 24192
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "tr-b2-day22-s10",
+   "fr": "Çocuk kitapları hayal gücünü besler.",
+   "ar": "كتب الأطفال بتغذي الخيال",
+   "bytes": 21504
+  },
+  {
+   "line": 11,
+   "file": "day22-line011.mp3",
+   "sentence_id": "tr-b2-day22-s11",
+   "fr": "Nazım Hikmet dünyaca tanınan bir şairdir.",
+   "ar": "ناظم حكمت شاعر معروف عالمياً",
+   "bytes": 22464
+  },
+  {
+   "line": 12,
+   "file": "day22-line012.mp3",
+   "sentence_id": "tr-b2-day22-s12",
+   "fr": "Anlatım bozukluğu metnin etkisini azaltıyor.",
+   "ar": "ضعف التعبير بيقلل تأثير النص",
+   "bytes": 21504
+  },
+  {
+   "line": 13,
+   "file": "day22-line013.mp3",
+   "sentence_id": "tr-b2-day22-s13",
+   "fr": "Kitaplar en sadık dostlardır.",
+   "ar": "الكتب أوفى الأصحاب",
+   "bytes": 22272
+  },
+  {
+   "line": 14,
+   "file": "day22-line014.mp3",
+   "sentence_id": "tr-b2-day22-s14",
+   "fr": "Kahramanın yolculuğu aslında kendini bulmasıdır.",
+   "ar": "رحلة البطل في الحقيقة رحلة اكتشاف نفسه",
+   "bytes": 25152
+  },
+  {
+   "line": 15,
+   "file": "day22-line015.mp3",
+   "sentence_id": "tr-b2-day22-s15",
+   "fr": "Edebi çeviri özel bir beceri ister.",
+   "ar": "الترجمة الأدبية محتاجة مهارة خاصة",
+   "bytes": 19968
+  }
+ ]
+}
