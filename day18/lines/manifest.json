@@ -1,0 +1,160 @@
+{
+ "level": "b2",
+ "day": 18,
+ "count": 19,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "tr-b2-day18-s01",
+   "fr": "İklim değişikliği haberlerini izliyor musun?",
+   "ar": "بتتابع أخبار تغير المناخ؟",
+   "bytes": 21504
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "tr-b2-day18-s02",
+   "fr": "Maalesef, orman yangınları her yaz tekrar ediyor.",
+   "ar": "للأسف، حرايق الغابات بتتكرر كل صيف",
+   "bytes": 27072
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "tr-b2-day18-s03",
+   "fr": "Yenilenebilir enerji kaynaklarına yatırım şart.",
+   "ar": "الاستثمار في الطاقة المتجددة ضروري",
+   "bytes": 24384
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "tr-b2-day18-s04",
+   "fr": "Kesinlikle. Geri dönüşüm alışkanlık hâline gelmeli.",
+   "ar": "أكيد. إعادة التدوير لازم تبقى عادة",
+   "bytes": 31104
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "tr-b2-day18-s05",
+   "fr": "Seçimlerde oy kullandın mı?",
+   "ar": "صوتك استخدمته في الانتخابات؟",
+   "bytes": 15552
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "tr-b2-day18-s06",
+   "fr": "Tabii, oy kullanmak vatandaşlık görevidir.",
+   "ar": "طبعاً، التصويت واجب كل مواطن",
+   "bytes": 22848
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "tr-b2-day18-s07",
+   "fr": "Gençlerin siyasete ilgisi artıyor, güzel bir şey.",
+   "ar": "اهتمام الشباب بالسياسة بيزيد، ده حاجة حلوة",
+   "bytes": 26688
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "tr-b2-day18-s08",
+   "fr": "Evet. Senin üniversite hayalin ne oldu?",
+   "ar": "أيوه. إيه أخبار حلم الجامعة بتاعك؟",
+   "bytes": 22272
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "tr-b2-day18-s09",
+   "fr": "Yurt dışında okumak istiyorum, burs başvuruları bitiyor bu hafta.",
+   "ar": "عايز أدرس بره، تقديم المنح بيخلص الأسبوع ده",
+   "bytes": 31488
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "tr-b2-day18-s10",
+   "fr": "Hadi inşallah. Sınav stresi başarıyı etkiliyor, dikkat et.",
+   "ar": "يا رب. ضغط الامتحانات بيأثر على المستوى، خد بالك",
+   "bytes": 28608
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "tr-b2-day18-s11",
+   "fr": "Düzenli taramalar yaptırıyorum, sağlık da önemli.",
+   "ar": "بعمل فحوصات منتظمة، الصحة كمان مهمة",
+   "bytes": 28992
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "tr-b2-day18-s12",
+   "fr": "Aferin. Erken teşhis tedavi şansını artırıyor.",
+   "ar": "برافو عليك. التشخيص المبكر بيزيد فرص الشفا",
+   "bytes": 28608
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "tr-b2-day18-s13",
+   "fr": "Hafta sonu sergi açılışı var, geliyor musun?",
+   "ar": "فيه افتتاح معرض أجازة الأسبوع، جاي؟",
+   "bytes": 21888
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "tr-b2-day18-s14",
+   "fr": "Evet, sanatseverler yoğun ilgi gösteriyormuş.",
+   "ar": "أيوه، بيقولوا في اهتمام كبير من محبي الفن",
+   "bytes": 24768
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "tr-b2-day18-s15",
+   "fr": "Tiyatro oyununun biletleri tükenmiş maalesef.",
+   "ar": "تذاكر المسرحية خلصت للأسف",
+   "bytes": 24192
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "tr-b2-day18-s16",
+   "fr": "Sorun değil, kitap fuarına gideriz.",
+   "ar": "مش مشكلة، نروح معرض الكتاب",
+   "bytes": 19968
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "tr-b2-day18-s17",
+   "fr": "Süper fikir. Hava kirliliğinden kaçarız biraz.",
+   "ar": "فكرة جميلة. نهرب شوية من تلوث الهوا",
+   "bytes": 28224
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "tr-b2-day18-s18",
+   "fr": "Görüşürüz o zaman cumartesi.",
+   "ar": "يبقى نتقابل يوم السبت",
+   "bytes": 14592
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "tr-b2-day18-s19",
+   "fr": "Sabırsızlıkla bekliyorum.",
+   "ar": "مستني بفارغ الصبر",
+   "bytes": 15552
+  }
+ ]
+}
