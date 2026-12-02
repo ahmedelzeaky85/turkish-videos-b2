@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 3,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day03-line001.mp3",
+   "sentence_id": "tr-b2-day03-s01",
+   "fr": "Müdür, toplantının ertelendiğini söyledi.",
+   "ar": "المدير قال إن الاجتماع اتأجل",
+   "bytes": 19968
+  },
+  {
+   "line": 2,
+   "file": "day03-line002.mp3",
+   "sentence_id": "tr-b2-day03-s02",
+   "fr": "Annem, yemeğin hazır olduğunu haber verdi.",
+   "ar": "أمي قالتلي إن الأكل جهز",
+   "bytes": 20928
+  },
+  {
+   "line": 3,
+   "file": "day03-line003.mp3",
+   "sentence_id": "tr-b2-day03-s03",
+   "fr": "Arkadaşım, yeni bir iş bulduğunu anlattı.",
+   "ar": "صاحبي حكالي إنه لقى شغل جديد",
+   "bytes": 20352
+  },
+  {
+   "line": 4,
+   "file": "day03-line004.mp3",
+   "sentence_id": "tr-b2-day03-s04",
+   "fr": "Doktor, her gün yürümemi tavsiye etti.",
+   "ar": "الدكتور نصحني أمشي كل يوم",
+   "bytes": 19392
+  },
+  {
+   "line": 5,
+   "file": "day03-line005.mp3",
+   "sentence_id": "tr-b2-day03-s05",
+   "fr": "Öğretmen, sınavın zor olacağını belirtti.",
+   "ar": "المدرس قال إن الامتحان هيكون صعب",
+   "bytes": 22272
+  },
+  {
+   "line": 6,
+   "file": "day03-line006.mp3",
+   "sentence_id": "tr-b2-day03-s06",
+   "fr": "Gazete, fiyatların artacağını yazdı.",
+   "ar": "الجورنال كتب إن الأسعار هتزيد",
+   "bytes": 21504
+  },
+  {
+   "line": 7,
+   "file": "day03-line007.mp3",
+   "sentence_id": "tr-b2-day03-s07",
+   "fr": "Komşum, evini satmayı düşündüğünü söyledi.",
+   "ar": "جاري قال إنه ناوي يبيع بيته",
+   "bytes": 21504
+  },
+  {
+   "line": 8,
+   "file": "day03-line008.mp3",
+   "sentence_id": "tr-b2-day03-s08",
+   "fr": "Patron, zam yapılacağını müjdeledi.",
+   "ar": "المدير بشرنا إن في زيادة جاية",
+   "bytes": 19584
+  },
+  {
+   "line": 9,
+   "file": "day03-line009.mp3",
+   "sentence_id": "tr-b2-day03-s09",
+   "fr": "Babam, arabanın tamirde olduğunu hatırlattı.",
+   "ar": "بابا فكرني إن العربية في الورشة",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day03-line010.mp3",
+   "sentence_id": "tr-b2-day03-s10",
+   "fr": "Polis, yolun kapalı olduğunu bildirdi.",
+   "ar": "البوليس قال إن الطريق مقفول",
+   "bytes": 20352
+  },
+  {
+   "line": 11,
+   "file": "day03-line011.mp3",
+   "sentence_id": "tr-b2-day03-s11",
+   "fr": "Kardeşim, üniversiteyi kazandığını duyurdu.",
+   "ar": "أخويا أعلن إنه نجح في الجامعة",
+   "bytes": 19968
+  },
+  {
+   "line": 12,
+   "file": "day03-line012.mp3",
+   "sentence_id": "tr-b2-day03-s12",
+   "fr": "Satıcı, ürünün garantili olduğunu iddia etti.",
+   "ar": "البياع قال إن المنتج عليه ضمان",
+   "bytes": 25344
+  },
+  {
+   "line": 13,
+   "file": "day03-line013.mp3",
+   "sentence_id": "tr-b2-day03-s13",
+   "fr": "Rehber, müzenin pazartesi kapalı olduğunu açıkladı.",
+   "ar": "المرشد وضح إن المتحف مقفول يوم الاتنين",
+   "bytes": 26112
+  },
+  {
+   "line": 14,
+   "file": "day03-line014.mp3",
+   "sentence_id": "tr-b2-day03-s14",
+   "fr": "Sekreter, randevunun iptal edildiğini iletti.",
+   "ar": "السكرتيرة بلغتني إن الميعاد اتلغى",
+   "bytes": 22464
+  },
+  {
+   "line": 15,
+   "file": "day03-line015.mp3",
+   "sentence_id": "tr-b2-day03-s15",
+   "fr": "Arkadaşım, bana yardım edeceğine söz verdi.",
+   "ar": "صاحبي وعدني إنه هيساعدني",
+   "bytes": 20544
+  }
+ ]
+}
