@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 7,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "tr-b2-day07-s01",
+   "fr": "Sosyal medya hayatımızın bir parçası oldu.",
+   "ar": "السوشيال ميديا بقت جزء من حياتنا",
+   "bytes": 23424
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "tr-b2-day07-s02",
+   "fr": "Bu video bir gecede milyonlarca izlendi.",
+   "ar": "الفيديو ده اتفرج عليه ملايين في ليلة واحدة",
+   "bytes": 24192
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "tr-b2-day07-s03",
+   "fr": "Haberin doğruluğunu kontrol etmeden paylaşma.",
+   "ar": "ما تشاركش الخبر قبل ما تتأكد إنه صح",
+   "bytes": 20352
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "tr-b2-day07-s04",
+   "fr": "İnternetteki yorumlara fazla aldırma.",
+   "ar": "ما تأخدش في بالك من التعليقات على النت",
+   "bytes": 19968
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "tr-b2-day07-s05",
+   "fr": "Takipçi sayım her geçen gün artıyor.",
+   "ar": "عدد المتابعين بيزيد كل يوم",
+   "bytes": 17664
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "tr-b2-day07-s06",
+   "fr": "Bu hesap sahte çıktı.",
+   "ar": "الحساب ده طلع مزور",
+   "bytes": 12864
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "tr-b2-day07-s07",
+   "fr": "Sosyal medya yüzünden yüz yüze iletişim azaldı.",
+   "ar": "بسبب السوشيال ميديا الكلام وش لوش قل",
+   "bytes": 26112
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "tr-b2-day07-s08",
+   "fr": "Fenomenlerin gençler üzerindeki etkisi büyük.",
+   "ar": "تأثير المشاهير على الشباب كبير",
+   "bytes": 22272
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "tr-b2-day07-s09",
+   "fr": "Paylaşımım yüzlerce beğeni aldı.",
+   "ar": "البوست بتاعي جاب مئات اللايكات",
+   "bytes": 19584
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "tr-b2-day07-s10",
+   "fr": "İnternet bağımlılığı ciddi bir sorun.",
+   "ar": "إدمان النت مشكلة جدية",
+   "bytes": 19392
+  },
+  {
+   "line": 11,
+   "file": "day07-line011.mp3",
+   "sentence_id": "tr-b2-day07-s11",
+   "fr": "Kişisel verilerimizi korumalıyız.",
+   "ar": "لازم نحمي بياناتنا الشخصية",
+   "bytes": 19584
+  },
+  {
+   "line": 12,
+   "file": "day07-line012.mp3",
+   "sentence_id": "tr-b2-day07-s12",
+   "fr": "Bu platform gizlilik ayarlarını güncelledi.",
+   "ar": "المنصة دي حدثت إعدادات الخصوصية",
+   "bytes": 22464
+  },
+  {
+   "line": 13,
+   "file": "day07-line013.mp3",
+   "sentence_id": "tr-b2-day07-s13",
+   "fr": "Siber zorbalığa karşı dikkatli olmalıyız.",
+   "ar": "لازم ننتبه للتنمر الإلكتروني",
+   "bytes": 22272
+  },
+  {
+   "line": 14,
+   "file": "day07-line014.mp3",
+   "sentence_id": "tr-b2-day07-s14",
+   "fr": "Sosyal medyada geçirilen süreyi kısıtladım.",
+   "ar": "قللت الوقت اللي بقضيه على السوشيال ميديا",
+   "bytes": 22272
+  },
+  {
+   "line": 15,
+   "file": "day07-line015.mp3",
+   "sentence_id": "tr-b2-day07-s15",
+   "fr": "Sanal dünya gerçek hayatın yerini tutamaz.",
+   "ar": "العالم الافتراضي مش ممكن يعوض الحياة الحقيقية",
+   "bytes": 26112
+  }
+ ]
+}
